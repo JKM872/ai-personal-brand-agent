@@ -167,25 +167,11 @@
     "https://research.google/blog/supercharging-transformer-residual-connections/",
     "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
     "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-    "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+    "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "https://github.com/nexu-io/opengame",
+    "https://github.com/w01fb0ss/PiBot"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-08 05:00:27",
-      "title": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
-      "source": "Hacker News",
-      "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
-      "score": 60,
-      "folder": "2026-11-08_0500_proj_autonoma_os_claude-code-s-don-t-ask-again-exposes-pa"
-    },
-    {
-      "timestamp": "2026-11-08 05:00:27",
-      "title": "Same Behavior, Different Mechanism: What Finite Experiments Can Certify About Integrated Information",
-      "source": "ArXiv",
-      "url": "http://arxiv.org/abs/2611.08469v1",
-      "score": 30,
-      "folder": "2026-11-08_0500_proj_demo_client_same-behavior-different-mechanism-what-f"
-    },
     {
       "timestamp": "2026-11-08 12:55:33",
       "title": "Goodbye Claude, Hello Pi",
@@ -969,6 +955,22 @@
       "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
       "score": 60,
       "folder": "2026-11-28_1940_proj_demo_client_silently-degrading-the-model-s-capabilit"
+    },
+    {
+      "timestamp": "2026-11-29 06:12:45",
+      "title": "nexu-io/opengame",
+      "source": "GitHub",
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 45.8,
+      "folder": "2026-11-29_0612_proj_autonoma_os_nexu-io-opengame"
+    },
+    {
+      "timestamp": "2026-11-29 06:12:45",
+      "title": "w01fb0ss/PiBot",
+      "source": "GitHub",
+      "url": "https://github.com/w01fb0ss/PiBot",
+      "score": 32.2,
+      "folder": "2026-11-29_0612_proj_demo_client_w01fb0ss-pibot"
     }
   ]
 }
