@@ -169,25 +169,11 @@
     "https://xinyadu.github.io/blog/claude-code-sabotage.html",
     "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
     "https://github.com/nexu-io/opengame",
-    "https://github.com/w01fb0ss/PiBot"
+    "https://github.com/w01fb0ss/PiBot",
+    "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-08 12:55:33",
-      "title": "Goodbye Claude, Hello Pi",
-      "source": "Hacker News",
-      "url": "https://caleb.software/posts/claude-to-pi.html",
-      "score": 60,
-      "folder": "2026-11-08_1255_proj_autonoma_os_goodbye-claude-hello-pi"
-    },
-    {
-      "timestamp": "2026-11-08 12:55:33",
-      "title": "Agent memory needs its OpenTelemetry moment",
-      "source": "Hacker News",
-      "url": "https://www.lorekit.io/blog/open-agent-memory-format",
-      "score": 48.8,
-      "folder": "2026-11-08_1255_proj_demo_client_agent-memory-needs-its-opentelemetry-mom"
-    },
     {
       "timestamp": "2026-11-08 21:49:00",
       "title": "Goldman Sachs Is Pulling Claude Code from Its Bankers and Traders",
@@ -971,6 +957,22 @@
       "url": "https://github.com/w01fb0ss/PiBot",
       "score": 32.2,
       "folder": "2026-11-29_0612_proj_demo_client_w01fb0ss-pibot"
+    },
+    {
+      "timestamp": "2026-11-29 20:04:33",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "source": "Hacker News",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "score": 75,
+      "folder": "2026-11-29_2004_proj_autonoma_os_google-antigravity-acp-using-custom-agen"
+    },
+    {
+      "timestamp": "2026-11-29 20:04:33",
+      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+      "source": "Hacker News",
+      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+      "score": 51.6,
+      "folder": "2026-11-29_2004_proj_demo_client_the-m-vave-fm-1-fm-synthesizer-and-the-s"
     }
   ]
 }
