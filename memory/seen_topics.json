@@ -171,25 +171,11 @@
     "https://github.com/nexu-io/opengame",
     "https://github.com/w01fb0ss/PiBot",
     "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-    "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source"
+    "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+    "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+    "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-08 21:49:00",
-      "title": "Goldman Sachs Is Pulling Claude Code from Its Bankers and Traders",
-      "source": "Hacker News",
-      "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
-      "score": 60,
-      "folder": "2026-11-08_2148_proj_autonoma_os_goldman-sachs-is-pulling-claude-code-fro"
-    },
-    {
-      "timestamp": "2026-11-08 21:49:00",
-      "title": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
-      "source": "Hacker News",
-      "url": "https://github.com/synchopate/llama-modchip",
-      "score": 60,
-      "folder": "2026-11-08_2148_proj_demo_client_llama-modchip-284b-deepseek-on-64gb-ram-"
-    },
     {
       "timestamp": "2026-11-09 05:11:38",
       "title": "How I Fight AI Brain Fry",
@@ -973,6 +959,22 @@
       "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
       "score": 51.6,
       "folder": "2026-11-29_2004_proj_demo_client_the-m-vave-fm-1-fm-synthesizer-and-the-s"
+    },
+    {
+      "timestamp": "2026-11-30 06:53:59",
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "source": "Hacker News",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "score": 64.0,
+      "folder": "2026-11-30_0653_proj_autonoma_os_nvidia-reportedly-cuts-gaming-gpu-supply"
+    },
+    {
+      "timestamp": "2026-11-30 06:53:59",
+      "title": "Claude and I found a dwarf planet candidate",
+      "source": "Hacker News",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "score": 60,
+      "folder": "2026-11-30_0653_proj_demo_client_claude-and-i-found-a-dwarf-planet-candid"
     }
   ]
 }
