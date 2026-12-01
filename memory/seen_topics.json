@@ -173,25 +173,11 @@
     "https://github.com/google-antigravity/antigravity-cli/issues/1890",
     "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
     "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-    "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+    "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+    "https://www.crowdgpt.net/",
+    "https://weights-as-code.pages.dev/"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-09 05:11:38",
-      "title": "How I Fight AI Brain Fry",
-      "source": "Hacker News",
-      "url": "https://sergeykuhne.com/blog/fighting-ai-brain-fry",
-      "score": 58.4,
-      "folder": "2026-11-09_0511_proj_autonoma_os_how-i-fight-ai-brain-fry"
-    },
-    {
-      "timestamp": "2026-11-09 05:11:38",
-      "title": "CodeQuant2: Enhanced Outlier Mitigation and Adaptive Clustering for Low-Precision LRMs",
-      "source": "ArXiv",
-      "url": "http://arxiv.org/abs/2611.09868v1",
-      "score": 45,
-      "folder": "2026-11-09_0511_proj_demo_client_codequant2-enhanced-outlier-mitigation-a"
-    },
     {
       "timestamp": "2026-11-09 15:31:25",
       "title": "I'm not convinced the AI bubble exists",
@@ -975,6 +961,22 @@
       "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
       "score": 60,
       "folder": "2026-11-30_0653_proj_demo_client_claude-and-i-found-a-dwarf-planet-candid"
+    },
+    {
+      "timestamp": "2026-12-01 01:22:52",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "source": "Hacker News",
+      "url": "https://www.crowdgpt.net/",
+      "score": 60,
+      "folder": "2026-12-01_0122_proj_autonoma_os_crowdgpt-a-collaboratively-trained-ai"
+    },
+    {
+      "timestamp": "2026-12-01 01:22:52",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "source": "Hacker News",
+      "url": "https://weights-as-code.pages.dev/",
+      "score": 60,
+      "folder": "2026-12-01_0122_proj_demo_client_i-built-an-llm-where-gemini-4-wrote-the-"
     }
   ]
 }
