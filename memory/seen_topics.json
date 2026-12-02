@@ -175,25 +175,11 @@
     "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
     "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
     "https://www.crowdgpt.net/",
-    "https://weights-as-code.pages.dev/"
+    "https://weights-as-code.pages.dev/",
+    "https://www.aboutamazon.com/amazon-ergo",
+    "https://astral.sh/blog/ty-1.0"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-09 15:31:25",
-      "title": "I'm not convinced the AI bubble exists",
-      "source": "Hacker News",
-      "url": "https://matteoraso.github.io/im-not-convinced-the-ai-bubble-exists.html#im-not-convinced-the-ai-bubble-exists",
-      "score": 60,
-      "folder": "2026-11-09_1531_proj_autonoma_os_i-m-not-convinced-the-ai-bubble-exists"
-    },
-    {
-      "timestamp": "2026-11-09 15:31:25",
-      "title": "sarpstar/cinecode",
-      "source": "GitHub",
-      "url": "https://github.com/sarpstar/cinecode",
-      "score": 33.3,
-      "folder": "2026-11-09_1531_proj_demo_client_sarpstar-cinecode"
-    },
     {
       "timestamp": "2026-11-10 01:16:52",
       "title": "Claude Fable 5.2 and Mythos 5.2",
@@ -977,6 +963,22 @@
       "url": "https://weights-as-code.pages.dev/",
       "score": 60,
       "folder": "2026-12-01_0122_proj_demo_client_i-built-an-llm-where-gemini-4-wrote-the-"
+    },
+    {
+      "timestamp": "2026-12-02 01:33:37",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "source": "Hacker News",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "score": 60,
+      "folder": "2026-12-02_0133_proj_autonoma_os_amazon-ergo-a-fast-cost-effective-open-w"
+    },
+    {
+      "timestamp": "2026-12-02 01:33:37",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "source": "Hacker News",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "score": 60,
+      "folder": "2026-12-02_0133_proj_demo_client_ty-1-0-fast-python-type-checker-and-lang"
     }
   ]
 }
