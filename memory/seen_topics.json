@@ -177,25 +177,11 @@
     "https://www.crowdgpt.net/",
     "https://weights-as-code.pages.dev/",
     "https://www.aboutamazon.com/amazon-ergo",
-    "https://astral.sh/blog/ty-1.0"
+    "https://astral.sh/blog/ty-1.0",
+    "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "https://gamemaker.io/en/blog/gamemaker-ai-contributions"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-10 01:16:52",
-      "title": "Claude Fable 5.2 and Mythos 5.2",
-      "source": "Hacker News",
-      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-      "score": 60,
-      "folder": "2026-11-10_0116_proj_autonoma_os_claude-fable-5-2-and-mythos-5-2"
-    },
-    {
-      "timestamp": "2026-11-10 01:16:52",
-      "title": "Google Gemini routes personal Drive files and emails to human annotators",
-      "source": "Hacker News",
-      "url": "https://github.com/thisisme6598/gemini_files/",
-      "score": 60,
-      "folder": "2026-11-10_0116_proj_demo_client_google-gemini-routes-personal-drive-file"
-    },
     {
       "timestamp": "2026-11-10 14:30:11",
       "title": "Programming Prescience: Issues in Human Construction of Forecasting Bots",
@@ -979,6 +965,22 @@
       "url": "https://astral.sh/blog/ty-1.0",
       "score": 60,
       "folder": "2026-12-02_0133_proj_demo_client_ty-1-0-fast-python-type-checker-and-lang"
+    },
+    {
+      "timestamp": "2026-12-03 06:33:01",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "source": "Hacker News",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "score": 60,
+      "folder": "2026-12-03_0632_proj_autonoma_os_post-quantum-wireguard-wireguard-v2-ongo"
+    },
+    {
+      "timestamp": "2026-12-03 06:33:01",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "source": "Hacker News",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "score": 60,
+      "folder": "2026-12-03_0632_proj_demo_client_gamemaker-adopts-godot-s-ai-policy-hopin"
     }
   ]
 }
