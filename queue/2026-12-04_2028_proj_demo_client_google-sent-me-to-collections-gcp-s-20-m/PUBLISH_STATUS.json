@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-12-04 20:28:19",
+  "mode": "dry_run",
+  "topic": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+  "dispatches": {
+    "website_article": "AWAITING_APPROVAL",
+    "linkedin": "AWAITING_APPROVAL",
+    "webhook": "AWAITING_APPROVAL",
+    "telegram": "AWAITING_APPROVAL",
+    "newsletter": "AWAITING_APPROVAL"
+  },
+  "status_summary": "GOTOWE W KOLEJCE — czeka na akceptację człowieka (python approve.py list)"
+}

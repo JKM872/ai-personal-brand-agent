@@ -181,25 +181,11 @@
     "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
     "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
     "https://github.com/wrong-nebula/forma",
-    "https://drawsolve.com/blog/building-with-ai"
+    "https://drawsolve.com/blog/building-with-ai",
+    "https://an.dywa.ng/ecc.html",
+    "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-10 22:57:10",
-      "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
-      "source": "Hacker News",
-      "url": "https://github.com/GoogleChrome/modern-web-guidance",
-      "score": 74.3,
-      "folder": "2026-11-10_2257_proj_autonoma_os_show-hn-get-your-coding-agent-off-2019-j"
-    },
-    {
-      "timestamp": "2026-11-10 22:57:10",
-      "title": "AI usage generates a fragile codebase",
-      "source": "Hacker News",
-      "url": "https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/",
-      "score": 60,
-      "folder": "2026-11-10_2257_proj_demo_client_ai-usage-generates-a-fragile-codebase"
-    },
     {
       "timestamp": "2026-11-11 05:12:26",
       "title": "expo/exact",
@@ -983,6 +969,22 @@
       "url": "https://drawsolve.com/blog/building-with-ai",
       "score": 60,
       "folder": "2026-12-04_0736_proj_demo_client_i-quit-big-tech-to-build-with-ai"
+    },
+    {
+      "timestamp": "2026-12-04 20:28:19",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "source": "Hacker News",
+      "url": "https://an.dywa.ng/ecc.html",
+      "score": 60,
+      "folder": "2026-12-04_2028_proj_autonoma_os_did-ai-rediscover-a-cryptographic-attack"
+    },
+    {
+      "timestamp": "2026-12-04 20:28:19",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "source": "Hacker News",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "score": 60,
+      "folder": "2026-12-04_2028_proj_demo_client_google-sent-me-to-collections-gcp-s-20-m"
     }
   ]
 }
