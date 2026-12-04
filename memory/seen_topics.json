@@ -179,25 +179,11 @@
     "https://www.aboutamazon.com/amazon-ergo",
     "https://astral.sh/blog/ty-1.0",
     "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-    "https://gamemaker.io/en/blog/gamemaker-ai-contributions"
+    "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+    "https://github.com/wrong-nebula/forma",
+    "https://drawsolve.com/blog/building-with-ai"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-10 14:30:11",
-      "title": "Programming Prescience: Issues in Human Construction of Forecasting Bots",
-      "source": "ArXiv",
-      "url": "http://arxiv.org/abs/2611.12834v1",
-      "score": 45,
-      "folder": "2026-11-10_1430_proj_autonoma_os_programming-prescience-issues-in-human-c"
-    },
-    {
-      "timestamp": "2026-11-10 14:30:11",
-      "title": "JosssphZhou/poki",
-      "source": "GitHub",
-      "url": "https://github.com/JosssphZhou/poki",
-      "score": 33.8,
-      "folder": "2026-11-10_1430_proj_demo_client_josssphzhou-poki"
-    },
     {
       "timestamp": "2026-11-10 22:57:10",
       "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
@@ -981,6 +967,22 @@
       "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
       "score": 60,
       "folder": "2026-12-03_0632_proj_demo_client_gamemaker-adopts-godot-s-ai-policy-hopin"
+    },
+    {
+      "timestamp": "2026-12-04 07:36:26",
+      "title": "wrong-nebula/forma",
+      "source": "GitHub",
+      "url": "https://github.com/wrong-nebula/forma",
+      "score": 75,
+      "folder": "2026-12-04_0736_proj_autonoma_os_wrong-nebula-forma"
+    },
+    {
+      "timestamp": "2026-12-04 07:36:26",
+      "title": "I quit big tech to build with AI",
+      "source": "Hacker News",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "score": 60,
+      "folder": "2026-12-04_0736_proj_demo_client_i-quit-big-tech-to-build-with-ai"
     }
   ]
 }
