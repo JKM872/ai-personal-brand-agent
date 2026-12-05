@@ -183,25 +183,11 @@
     "https://github.com/wrong-nebula/forma",
     "https://drawsolve.com/blog/building-with-ai",
     "https://an.dywa.ng/ecc.html",
-    "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
+    "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "https://spectrum.ieee.org/anthropic-ipo-security",
+    "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-11 05:12:26",
-      "title": "expo/exact",
-      "source": "GitHub",
-      "url": "https://github.com/expo/exact",
-      "score": 38.3,
-      "folder": "2026-11-11_0512_proj_autonoma_os_expo-exact"
-    },
-    {
-      "timestamp": "2026-11-11 05:12:26",
-      "title": "DIYgod/pinky",
-      "source": "GitHub",
-      "url": "https://github.com/DIYgod/pinky",
-      "score": 32.4,
-      "folder": "2026-11-11_0512_proj_demo_client_diygod-pinky"
-    },
     {
       "timestamp": "2026-11-11 13:45:19",
       "title": "Google SWE points 48 AI agents at NASA Lidar, finds unmapped Maya pyramid in 72h",
@@ -985,6 +971,22 @@
       "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
       "score": 60,
       "folder": "2026-12-04_2028_proj_demo_client_google-sent-me-to-collections-gcp-s-20-m"
+    },
+    {
+      "timestamp": "2026-12-05 06:37:45",
+      "title": "Claude still falls for old jailbreak exploits",
+      "source": "Hacker News",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "score": 60,
+      "folder": "2026-12-05_0637_proj_autonoma_os_claude-still-falls-for-old-jailbreak-exp"
+    },
+    {
+      "timestamp": "2026-12-05 06:37:45",
+      "title": "Intellectual Debt After Generative AI",
+      "source": "Hacker News",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "score": 60,
+      "folder": "2026-12-05_0637_proj_demo_client_intellectual-debt-after-generative-ai"
     }
   ]
 }
