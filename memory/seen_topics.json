@@ -187,25 +187,11 @@
     "https://spectrum.ieee.org/anthropic-ipo-security",
     "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
     "https://mistral.ai/products/vibe/",
-    "https://github.com/erkamyaman/safe-anything"
+    "https://github.com/erkamyaman/safe-anything",
+    "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "https://oleksgorpynich.com/blog/claude-drone"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-12 00:13:07",
-      "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
-      "source": "Hacker News",
-      "url": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/",
-      "score": 75,
-      "folder": "2026-11-12_0013_proj_autonoma_os_united-airlines-bans-ai-agents-from-book"
-    },
-    {
-      "timestamp": "2026-11-12 00:13:07",
-      "title": "My AI agents found an unmapped Maya site",
-      "source": "Hacker News",
-      "url": "https://pietromiotti.com/latest/maya-site",
-      "score": 75,
-      "folder": "2026-11-12_0013_proj_demo_client_my-ai-agents-found-an-unmapped-maya-site"
-    },
     {
       "timestamp": "2026-11-12 14:48:59",
       "title": "Gemini Decisions API",
@@ -989,6 +975,22 @@
       "url": "https://github.com/erkamyaman/safe-anything",
       "score": 35.1,
       "folder": "2026-12-05_2000_proj_demo_client_erkamyaman-safe-anything"
+    },
+    {
+      "timestamp": "2026-12-06 06:24:24",
+      "title": "The bitter lesson for agent memory",
+      "source": "Hacker News",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "score": 75,
+      "folder": "2026-12-06_0624_proj_autonoma_os_the-bitter-lesson-for-agent-memory"
+    },
+    {
+      "timestamp": "2026-12-06 06:24:24",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "source": "Hacker News",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "score": 39.1,
+      "folder": "2026-12-06_0624_proj_demo_client_i-gave-claude-a-100-drone-and-some-instr"
     }
   ]
 }
