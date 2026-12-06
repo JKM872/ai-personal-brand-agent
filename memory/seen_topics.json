@@ -189,25 +189,11 @@
     "https://mistral.ai/products/vibe/",
     "https://github.com/erkamyaman/safe-anything",
     "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-    "https://oleksgorpynich.com/blog/claude-drone"
+    "https://oleksgorpynich.com/blog/claude-drone",
+    "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "https://microsoft.ai/news/mai-transcribe-2-5/"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-12 14:48:59",
-      "title": "Gemini Decisions API",
-      "source": "Hacker News",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-      "score": 60,
-      "folder": "2026-11-12_1448_proj_autonoma_os_gemini-decisions-api"
-    },
-    {
-      "timestamp": "2026-11-12 14:48:59",
-      "title": "agentes-chat/agentes-chat",
-      "source": "GitHub",
-      "url": "https://github.com/agentes-chat/agentes-chat",
-      "score": 33.9,
-      "folder": "2026-11-12_1448_proj_demo_client_agentes-chat-agentes-chat"
-    },
     {
       "timestamp": "2026-11-12 23:18:55",
       "title": "Gemini 4 Hydrogen",
@@ -991,6 +977,22 @@
       "url": "https://oleksgorpynich.com/blog/claude-drone",
       "score": 39.1,
       "folder": "2026-12-06_0624_proj_demo_client_i-gave-claude-a-100-drone-and-some-instr"
+    },
+    {
+      "timestamp": "2026-12-06 19:59:53",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "source": "Hacker News",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "score": 60,
+      "folder": "2026-12-06_1959_proj_autonoma_os_llm-ui-smells-and-how-to-avoid-them"
+    },
+    {
+      "timestamp": "2026-12-06 19:59:53",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "source": "Hacker News",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "score": 60,
+      "folder": "2026-12-06_1959_proj_demo_client_mai-transcribe-2-5-the-new-frontier-of-s"
     }
   ]
 }
