@@ -191,25 +191,11 @@
     "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
     "https://oleksgorpynich.com/blog/claude-drone",
     "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-    "https://microsoft.ai/news/mai-transcribe-2-5/"
+    "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "https://twitter.com/game00dev/status/2129709935953076495"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-12 23:18:55",
-      "title": "Gemini 4 Hydrogen",
-      "source": "Hacker News",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
-      "score": 60,
-      "folder": "2026-11-12_2318_proj_autonoma_os_gemini-4-hydrogen"
-    },
-    {
-      "timestamp": "2026-11-12 23:18:55",
-      "title": "Gemini 4 Hydrogen and Orchestrator",
-      "source": "Hacker News",
-      "url": "https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/",
-      "score": 59.0,
-      "folder": "2026-11-12_2318_proj_demo_client_gemini-4-hydrogen-and-orchestrator"
-    },
     {
       "timestamp": "2026-11-13 05:37:53",
       "title": "Chinese frontier AI models carry the fingerprint of export-controlled GPUs",
@@ -993,6 +979,22 @@
       "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
       "score": 60,
       "folder": "2026-12-06_1959_proj_demo_client_mai-transcribe-2-5-the-new-frontier-of-s"
+    },
+    {
+      "timestamp": "2026-12-07 06:53:50",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "source": "Hacker News",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "score": 60,
+      "folder": "2026-12-07_0653_proj_autonoma_os_nsa-weighing-restrictions-on-ai-powered-"
+    },
+    {
+      "timestamp": "2026-12-07 06:53:50",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "source": "Hacker News",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "score": 60,
+      "folder": "2026-12-07_0653_proj_demo_client_claude-now-burns-your-own-tokens-prepari"
     }
   ]
 }
