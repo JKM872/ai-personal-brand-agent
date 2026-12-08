@@ -195,25 +195,11 @@
     "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
     "https://twitter.com/game00dev/status/2129709935953076495",
     "https://github.com/wrong-nebula/sculta",
-    "https://cohere.com/blog/transcribe-2"
+    "https://cohere.com/blog/transcribe-2",
+    "https://carol-lyh.github.io/Jeveration/",
+    "https://github.com/mocasus/unprompted"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-13 14:08:02",
-      "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-      "source": "Hacker News",
-      "url": "https://status.claude.com/incidents/nn11wk485zfn",
-      "score": 60,
-      "folder": "2026-11-13_1407_proj_autonoma_os_elevated-errors-on-claude-ai-claude-code"
-    },
-    {
-      "timestamp": "2026-11-13 14:08:02",
-      "title": "Edge0-145B: Frontier AI Capabilities on Your Own Computer",
-      "source": "Hacker News",
-      "url": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
-      "score": 60,
-      "folder": "2026-11-13_1407_proj_demo_client_edge0-145b-frontier-ai-capabilities-on-y"
-    },
     {
       "timestamp": "2026-11-13 23:21:33",
       "title": "AI unlocks Gödel's notebooks, said to contain hundreds of proved theorems",
@@ -997,6 +983,22 @@
       "url": "https://cohere.com/blog/transcribe-2",
       "score": 60,
       "folder": "2026-12-08_0130_proj_demo_client_cohere-transcribe-2-open-weight-speech-r"
+    },
+    {
+      "timestamp": "2026-12-08 17:50:01",
+      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "source": "Hacker News",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "score": 34.6,
+      "folder": "2026-12-08_1749_proj_autonoma_os_jeveration-a-frozen-vision-language-mode"
+    },
+    {
+      "timestamp": "2026-12-08 17:50:01",
+      "title": "mocasus/unprompted",
+      "source": "GitHub",
+      "url": "https://github.com/mocasus/unprompted",
+      "score": 32.2,
+      "folder": "2026-12-08_1749_proj_demo_client_mocasus-unprompted"
     }
   ]
 }
