@@ -193,25 +193,11 @@
     "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
     "https://microsoft.ai/news/mai-transcribe-2-5/",
     "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-    "https://twitter.com/game00dev/status/2129709935953076495"
+    "https://twitter.com/game00dev/status/2129709935953076495",
+    "https://github.com/wrong-nebula/sculta",
+    "https://cohere.com/blog/transcribe-2"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-13 05:37:53",
-      "title": "Chinese frontier AI models carry the fingerprint of export-controlled GPUs",
-      "source": "Hacker News",
-      "url": "https://unemploymentlabs.com/checkpoint-forensics",
-      "score": 60,
-      "folder": "2026-11-13_0537_proj_autonoma_os_chinese-frontier-ai-models-carry-the-fin"
-    },
-    {
-      "timestamp": "2026-11-13 05:37:53",
-      "title": "AI is turning Apple's app review process into a nightmare for synth developers",
-      "source": "Hacker News",
-      "url": "https://synthanatomy.com/2026/11/ai-is-turning-apples-app-review-process-into-a-nightmare-for-developers.html",
-      "score": 47.8,
-      "folder": "2026-11-13_0537_proj_demo_client_ai-is-turning-apple-s-app-review-process"
-    },
     {
       "timestamp": "2026-11-13 14:08:02",
       "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
@@ -995,6 +981,22 @@
       "url": "https://twitter.com/game00dev/status/2129709935953076495",
       "score": 60,
       "folder": "2026-12-07_0653_proj_demo_client_claude-now-burns-your-own-tokens-prepari"
+    },
+    {
+      "timestamp": "2026-12-08 01:30:11",
+      "title": "wrong-nebula/sculta",
+      "source": "GitHub",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "score": 75,
+      "folder": "2026-12-08_0130_proj_autonoma_os_wrong-nebula-sculta"
+    },
+    {
+      "timestamp": "2026-12-08 01:30:11",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "source": "Hacker News",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "score": 60,
+      "folder": "2026-12-08_0130_proj_demo_client_cohere-transcribe-2-open-weight-speech-r"
     }
   ]
 }
