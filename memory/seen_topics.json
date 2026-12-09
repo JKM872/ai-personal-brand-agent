@@ -197,25 +197,11 @@
     "https://github.com/wrong-nebula/sculta",
     "https://cohere.com/blog/transcribe-2",
     "https://carol-lyh.github.io/Jeveration/",
-    "https://github.com/mocasus/unprompted"
+    "https://github.com/mocasus/unprompted",
+    "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-13 23:21:33",
-      "title": "AI unlocks Gödel's notebooks, said to contain hundreds of proved theorems",
-      "source": "Hacker News",
-      "url": "https://www.theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths",
-      "score": 60,
-      "folder": "2026-11-13_2321_proj_autonoma_os_ai-unlocks-g-del-s-notebooks-said-to-con"
-    },
-    {
-      "timestamp": "2026-11-13 23:21:33",
-      "title": "A technical vision for the Haskell ecosystem",
-      "source": "Hacker News",
-      "url": "https://discourse.haskell.org/t/a-technical-vision-for-the-haskell-ecosystem/15078",
-      "score": 53.4,
-      "folder": "2026-11-13_2321_proj_demo_client_a-technical-vision-for-the-haskell-ecosy"
-    },
     {
       "timestamp": "2026-11-14 05:27:48",
       "title": "Nvidia Allegedly Engineered Scarcity by Funding AI Startups to Buy Its GPUs",
@@ -999,6 +985,22 @@
       "url": "https://github.com/mocasus/unprompted",
       "score": 32.2,
       "folder": "2026-12-08_1749_proj_demo_client_mocasus-unprompted"
+    },
+    {
+      "timestamp": "2026-12-09 03:24:42",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "source": "Hacker News",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "score": 60,
+      "folder": "2026-12-09_0324_proj_autonoma_os_un-cri-de-c-ur-chiffr-restricting-llm-us"
+    },
+    {
+      "timestamp": "2026-12-09 03:24:42",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "source": "Hacker News",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "score": 60,
+      "folder": "2026-12-09_0324_proj_demo_client_on-donald-knuth-s-lecture-claude-and-the"
     }
   ]
 }
