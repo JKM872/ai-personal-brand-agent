@@ -199,25 +199,11 @@
     "https://carol-lyh.github.io/Jeveration/",
     "https://github.com/mocasus/unprompted",
     "https://web.eecs.umich.edu/~paulgrub/essay.html",
-    "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+    "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "https://weightspacelabs.ai/theta/",
+    "https://twitter.com/ID_AA_Carmack/status/2130364067005251907"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-14 05:27:48",
-      "title": "Nvidia Allegedly Engineered Scarcity by Funding AI Startups to Buy Its GPUs",
-      "source": "Hacker News",
-      "url": "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
-      "score": 70.0,
-      "folder": "2026-11-14_0527_proj_autonoma_os_nvidia-allegedly-engineered-scarcity-by-"
-    },
-    {
-      "timestamp": "2026-11-14 05:27:48",
-      "title": "Jonathan Blow – If AI solved coding, why is my software still the same? [video]",
-      "source": "Hacker News",
-      "url": "https://www.youtube.com/watch?v=IRK8h67ol7Q",
-      "score": 57.0,
-      "folder": "2026-11-14_0527_proj_demo_client_jonathan-blow-if-ai-solved-coding-why-is"
-    },
     {
       "timestamp": "2026-11-14 13:09:29",
       "title": "ArchSpace: Recording, Reviewing, and Referencing LLM Architecture Research",
@@ -1001,6 +987,22 @@
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "score": 60,
       "folder": "2026-12-09_0324_proj_demo_client_on-donald-knuth-s-lecture-claude-and-the"
+    },
+    {
+      "timestamp": "2026-12-09 20:11:04",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "source": "Hacker News",
+      "url": "https://weightspacelabs.ai/theta/",
+      "score": 60,
+      "folder": "2026-12-09_2011_proj_autonoma_os_theta-a-foundation-model-trained-on-neur"
+    },
+    {
+      "timestamp": "2026-12-09 20:11:04",
+      "title": "I am curious about the anti-AI motivations",
+      "source": "Hacker News",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "score": 60,
+      "folder": "2026-12-09_2011_proj_demo_client_i-am-curious-about-the-anti-ai-motivatio"
     }
   ]
 }
