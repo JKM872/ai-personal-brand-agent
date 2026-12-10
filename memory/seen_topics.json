@@ -201,25 +201,11 @@
     "https://web.eecs.umich.edu/~paulgrub/essay.html",
     "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
     "https://weightspacelabs.ai/theta/",
-    "https://twitter.com/ID_AA_Carmack/status/2130364067005251907"
+    "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+    "https://github.com/facebookresearch/universal-brain",
+    "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-14 13:09:29",
-      "title": "ArchSpace: Recording, Reviewing, and Referencing LLM Architecture Research",
-      "source": "ArXiv",
-      "url": "http://arxiv.org/abs/2611.17332v1",
-      "score": 30,
-      "folder": "2026-11-14_1309_proj_autonoma_os_archspace-recording-reviewing-and-refere"
-    },
-    {
-      "timestamp": "2026-11-14 13:09:29",
-      "title": "AgentSSL: Can MLE Agents Leverage Unlabeled Data?",
-      "source": "ArXiv",
-      "url": "http://arxiv.org/abs/2611.17323v1",
-      "score": 30,
-      "folder": "2026-11-14_1309_proj_demo_client_agentssl-can-mle-agents-leverage-unlabel"
-    },
     {
       "timestamp": "2026-11-14 22:05:32",
       "title": "Generative AI uses more energy on non-English text",
@@ -1003,6 +989,22 @@
       "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
       "score": 60,
       "folder": "2026-12-09_2011_proj_demo_client_i-am-curious-about-the-anti-ai-motivatio"
+    },
+    {
+      "timestamp": "2026-12-10 13:34:38",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "source": "Hacker News",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "score": 60,
+      "folder": "2026-12-10_1334_proj_autonoma_os_meta-s-universal-brain-model-one-encoder"
+    },
+    {
+      "timestamp": "2026-12-10 13:34:38",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "source": "Hacker News",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "score": 60,
+      "folder": "2026-12-10_1334_proj_demo_client_a-bill-to-provide-for-federal-oversight-"
     }
   ]
 }
