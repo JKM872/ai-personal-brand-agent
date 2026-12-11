@@ -203,25 +203,11 @@
     "https://weightspacelabs.ai/theta/",
     "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
     "https://github.com/facebookresearch/universal-brain",
-    "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+    "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+    "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+    "https://twitter.com/franzbruckhoff/status/2130839147124519241"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-14 22:05:32",
-      "title": "Generative AI uses more energy on non-English text",
-      "source": "Hacker News",
-      "url": "https://news.umich.edu/generative-ai-uses-more-energy-on-non-english-text/",
-      "score": 51.4,
-      "folder": "2026-11-14_2205_proj_autonoma_os_generative-ai-uses-more-energy-on-non-en"
-    },
-    {
-      "timestamp": "2026-11-14 22:05:32",
-      "title": "US IRS free online tax filing open source repo (2025)",
-      "source": "Hacker News",
-      "url": "https://github.com/IRS-Public/direct-file",
-      "score": 44.4,
-      "folder": "2026-11-14_2205_proj_demo_client_us-irs-free-online-tax-filing-open-sourc"
-    },
     {
       "timestamp": "2026-11-15 05:26:03",
       "title": "Nvidia deliberately kept GPU prices high through circular financing deals",
@@ -1005,6 +991,22 @@
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
       "score": 60,
       "folder": "2026-12-10_1334_proj_demo_client_a-bill-to-provide-for-federal-oversight-"
+    },
+    {
+      "timestamp": "2026-12-11 08:58:46",
+      "title": "Is your son an open source AI hacker?",
+      "source": "Hacker News",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "score": 60,
+      "folder": "2026-12-11_0858_proj_autonoma_os_is-your-son-an-open-source-ai-hacker"
+    },
+    {
+      "timestamp": "2026-12-11 08:58:46",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "source": "Hacker News",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "score": 60,
+      "folder": "2026-12-11_0858_proj_demo_client_us-govt-and-frontier-ai-labs-plotting-to"
     }
   ]
 }
