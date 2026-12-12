@@ -205,25 +205,11 @@
     "https://github.com/facebookresearch/universal-brain",
     "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
     "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-    "https://twitter.com/franzbruckhoff/status/2130839147124519241"
+    "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+    "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-15 05:26:03",
-      "title": "Nvidia deliberately kept GPU prices high through circular financing deals",
-      "source": "Hacker News",
-      "url": "https://www.techspot.com/news/114558-nvidia-deliberately-kept-gpu-prices-high-through-circular.html",
-      "score": 75,
-      "folder": "2026-11-15_0525_proj_autonoma_os_nvidia-deliberately-kept-gpu-prices-high"
-    },
-    {
-      "timestamp": "2026-11-15 05:26:03",
-      "title": "Show HN: DeepSeek V3 in ~200 lines of pure Jax",
-      "source": "Hacker News",
-      "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
-      "score": 43.7,
-      "folder": "2026-11-15_0525_proj_demo_client_show-hn-deepseek-v3-in-200-lines-of-pure"
-    },
     {
       "timestamp": "2026-11-15 13:38:02",
       "title": "Learning When Diffusion Language Models Should Regenerate",
@@ -1007,6 +993,22 @@
       "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
       "score": 60,
       "folder": "2026-12-11_0858_proj_demo_client_us-govt-and-frontier-ai-labs-plotting-to"
+    },
+    {
+      "timestamp": "2026-12-12 05:23:40",
+      "title": "GPT-6.3 Astra",
+      "source": "Hacker News",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "score": 60,
+      "folder": "2026-12-12_0523_proj_autonoma_os_gpt-6-3-astra"
+    },
+    {
+      "timestamp": "2026-12-12 05:23:41",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "source": "Hacker News",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "score": 60,
+      "folder": "2026-12-12_0523_proj_demo_client_gpt-6-3-astra-is-1-point-behind-claude-f"
     }
   ]
 }
