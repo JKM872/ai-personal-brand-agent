@@ -209,25 +209,11 @@
     "https://openai.com/index/introducing-gpt-6-3-astra/",
     "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
     "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-    "http://arxiv.org/abs/2612.17347v1"
+    "http://arxiv.org/abs/2612.17347v1",
+    "https://github.com/sai2fast/zword",
+    "http://arxiv.org/abs/2612.17336v1"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-15 22:35:39",
-      "title": "Claude Code and Codex reverse engineered my 1994 Jeep's ECU over a $3 Arduino [video]",
-      "source": "Hacker News",
-      "url": "https://www.youtube.com/watch?v=WPj3aQ-xxpI",
-      "score": 60,
-      "folder": "2026-11-15_2235_proj_autonoma_os_claude-code-and-codex-reverse-engineered"
-    },
-    {
-      "timestamp": "2026-11-15 22:35:39",
-      "title": "All AI-generated code should be Open Source",
-      "source": "Hacker News",
-      "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
-      "score": 60,
-      "folder": "2026-11-15_2235_proj_demo_client_all-ai-generated-code-should-be-open-sou"
-    },
     {
       "timestamp": "2026-11-16 05:24:13",
       "title": "hitkeeen/blender-ai-mcp-addon",
@@ -1011,6 +997,22 @@
       "url": "http://arxiv.org/abs/2612.17347v1",
       "score": 45,
       "folder": "2026-12-12_2145_proj_demo_client_mi-mmsearch-multi-image-vision-centric-b"
+    },
+    {
+      "timestamp": "2026-12-13 12:13:11",
+      "title": "sai2fast/zword",
+      "source": "GitHub",
+      "url": "https://github.com/sai2fast/zword",
+      "score": 42.3,
+      "folder": "2026-12-13_1213_proj_autonoma_os_sai2fast-zword"
+    },
+    {
+      "timestamp": "2026-12-13 12:13:11",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.17336v1",
+      "score": 30,
+      "folder": "2026-12-13_1213_proj_demo_client_agentic-video-motion-editing-with-point-"
     }
   ]
 }
