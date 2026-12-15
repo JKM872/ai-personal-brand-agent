@@ -213,25 +213,11 @@
     "https://github.com/sai2fast/zword",
     "http://arxiv.org/abs/2612.17336v1",
     "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-    "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
+    "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+    "https://gemini.google/overview/agent/",
+    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-16 15:09:04",
-      "title": "WeightBench: Evaluating Language Models as Weight-Space Programmers",
-      "source": "ArXiv",
-      "url": "http://arxiv.org/abs/2611.18553v1",
-      "score": 30,
-      "folder": "2026-11-16_1508_proj_autonoma_os_weightbench-evaluating-language-models-a"
-    },
-    {
-      "timestamp": "2026-11-16 15:09:04",
-      "title": "Imitation Bootstrapped Multi-Agent Reinforcement Learning",
-      "source": "ArXiv",
-      "url": "http://arxiv.org/abs/2611.18543v1",
-      "score": 30,
-      "folder": "2026-11-16_1508_proj_demo_client_imitation-bootstrapped-multi-agent-reinf"
-    },
     {
       "timestamp": "2026-11-17 01:42:51",
       "title": "credoksopho1984/blender-ai-copilot-studio",
@@ -1015,6 +1001,22 @@
       "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "score": 60,
       "folder": "2026-12-14_0727_proj_demo_client_young-viewers-are-losing-interest-in-ai-"
+    },
+    {
+      "timestamp": "2026-12-15 09:41:54",
+      "title": "Gemini Agent",
+      "source": "Hacker News",
+      "url": "https://gemini.google/overview/agent/",
+      "score": 75,
+      "folder": "2026-12-15_0941_proj_autonoma_os_gemini-agent"
+    },
+    {
+      "timestamp": "2026-12-15 09:41:54",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "source": "Hacker News",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "score": 60,
+      "folder": "2026-12-15_0941_proj_demo_client_gpt-6-3-astra-is-a-beast-at-video-creati"
     }
   ]
 }
