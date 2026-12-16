@@ -217,25 +217,11 @@
     "https://gemini.google/overview/agent/",
     "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-    "https://openintelligence.foundation/protect-open-models/"
+    "https://openintelligence.foundation/protect-open-models/",
+    "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-17 15:39:28",
-      "title": "Latent Lattice Language Models",
-      "source": "ArXiv",
-      "url": "http://arxiv.org/abs/2611.21608v1",
-      "score": 45,
-      "folder": "2026-11-17_1539_proj_autonoma_os_latent-lattice-language-models"
-    },
-    {
-      "timestamp": "2026-11-17 15:39:28",
-      "title": "How the Claude Code team thinks about verification",
-      "source": "Hacker News",
-      "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
-      "score": 42.4,
-      "folder": "2026-11-17_1539_proj_demo_client_how-the-claude-code-team-thinks-about-ve"
-    },
     {
       "timestamp": "2026-11-18 00:42:40",
       "title": "GPT‑6.2 Astra and Sol",
@@ -1019,6 +1005,22 @@
       "url": "https://openintelligence.foundation/protect-open-models/",
       "score": 60,
       "folder": "2026-12-16_0540_proj_demo_client_we-call-upon-congress-to-protect-open-so"
+    },
+    {
+      "timestamp": "2026-12-16 16:49:49",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "source": "Hacker News",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "score": 60,
+      "folder": "2026-12-16_1649_proj_autonoma_os_ai-attack-tools-are-making-margin-calls-"
+    },
+    {
+      "timestamp": "2026-12-16 16:49:49",
+      "title": "Gemini Titanium",
+      "source": "Hacker News",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "score": 49.4,
+      "folder": "2026-12-16_1649_proj_demo_client_gemini-titanium"
     }
   ]
 }
