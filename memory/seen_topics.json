@@ -219,25 +219,11 @@
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
     "https://openintelligence.foundation/protect-open-models/",
     "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+    "https://www.allstate.com/serviceupdate"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-18 00:42:40",
-      "title": "GPT‑6.2 Astra and Sol",
-      "source": "Hacker News",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
-      "score": 60,
-      "folder": "2026-11-18_0042_proj_autonoma_os_gpt-6-2-astra-and-sol"
-    },
-    {
-      "timestamp": "2026-11-18 00:42:40",
-      "title": "What is the best harness for each model?",
-      "source": "Hacker News",
-      "url": "https://runta.com/blog/introducing-frontierharness-eval-v1-1/",
-      "score": 60,
-      "folder": "2026-11-18_0042_proj_demo_client_what-is-the-best-harness-for-each-model"
-    },
     {
       "timestamp": "2026-11-18 15:17:40",
       "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
@@ -1021,6 +1007,22 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "score": 49.4,
       "folder": "2026-12-16_1649_proj_demo_client_gemini-titanium"
+    },
+    {
+      "timestamp": "2026-12-16 23:50:19",
+      "title": "AI undermines decades of research on effective problem solving",
+      "source": "Hacker News",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "score": 60,
+      "folder": "2026-12-16_2350_proj_autonoma_os_ai-undermines-decades-of-research-on-eff"
+    },
+    {
+      "timestamp": "2026-12-16 23:50:19",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "source": "Hacker News",
+      "url": "https://www.allstate.com/serviceupdate",
+      "score": 60,
+      "folder": "2026-12-16_2350_proj_demo_client_allstate-has-been-attacked-almost-contin"
     }
   ]
 }
