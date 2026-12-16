@@ -215,25 +215,11 @@
     "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
     "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
     "https://gemini.google/overview/agent/",
-    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "https://openintelligence.foundation/protect-open-models/"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-17 01:42:51",
-      "title": "credoksopho1984/blender-ai-copilot-studio",
-      "source": "GitHub",
-      "url": "https://github.com/credoksopho1984/blender-ai-copilot-studio",
-      "score": 30.2,
-      "folder": "2026-11-17_0142_proj_autonoma_os_credoksopho1984-blender-ai-copilot-studi"
-    },
-    {
-      "timestamp": "2026-11-17 01:42:51",
-      "title": "racdeufindurch198812/Blender-AI-MCP-Studio",
-      "source": "GitHub",
-      "url": "https://github.com/racdeufindurch198812/Blender-AI-MCP-Studio",
-      "score": 30.1,
-      "folder": "2026-11-17_0142_proj_demo_client_racdeufindurch198812-blender-ai-mcp-stud"
-    },
     {
       "timestamp": "2026-11-17 15:39:28",
       "title": "Latent Lattice Language Models",
@@ -1017,6 +1003,22 @@
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "score": 60,
       "folder": "2026-12-15_0941_proj_demo_client_gpt-6-3-astra-is-a-beast-at-video-creati"
+    },
+    {
+      "timestamp": "2026-12-16 05:40:32",
+      "title": "Gemini Decision 2",
+      "source": "Hacker News",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "score": 60,
+      "folder": "2026-12-16_0540_proj_autonoma_os_gemini-decision-2"
+    },
+    {
+      "timestamp": "2026-12-16 05:40:32",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "source": "Hacker News",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "score": 60,
+      "folder": "2026-12-16_0540_proj_demo_client_we-call-upon-congress-to-protect-open-so"
     }
   ]
 }
