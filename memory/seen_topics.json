@@ -225,25 +225,11 @@
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
     "https://wisdomtable.ai/",
     "https://github.com/future-agi/omega",
-    "https://github.com/xsser/agx"
+    "https://github.com/xsser/agx",
+    "https://www.anthropic.com/conjectures",
+    "http://arxiv.org/abs/2612.27231v1"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-19 07:12:19",
-      "title": "Gemini 4 Neon looks like an Opus 5.5 competitor",
-      "source": "Hacker News",
-      "url": "https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model/",
-      "score": 60,
-      "folder": "2026-11-19_0712_proj_autonoma_os_gemini-4-neon-looks-like-an-opus-5-5-com"
-    },
-    {
-      "timestamp": "2026-11-19 07:12:19",
-      "title": "LLM assisted reverse engineering",
-      "source": "Hacker News",
-      "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
-      "score": 45.0,
-      "folder": "2026-11-19_0712_proj_demo_client_llm-assisted-reverse-engineering"
-    },
     {
       "timestamp": "2026-11-19 20:08:28",
       "title": "Claude solves two open problems in the physics of black holes",
@@ -1027,6 +1013,22 @@
       "url": "https://github.com/xsser/agx",
       "score": 32.2,
       "folder": "2026-12-17_1235_proj_demo_client_xsser-agx"
+    },
+    {
+      "timestamp": "2026-12-17 21:52:37",
+      "title": "Claude Conjectures",
+      "source": "Hacker News",
+      "url": "https://www.anthropic.com/conjectures",
+      "score": 60,
+      "folder": "2026-12-17_2152_proj_autonoma_os_claude-conjectures"
+    },
+    {
+      "timestamp": "2026-12-17 21:52:37",
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.27231v1",
+      "score": 30,
+      "folder": "2026-12-17_2152_proj_demo_client_noisy-latent-semantics-matter-pushing-th"
     }
   ]
 }
