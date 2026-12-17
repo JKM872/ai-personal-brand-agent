@@ -221,25 +221,11 @@
     "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-    "https://www.allstate.com/serviceupdate"
+    "https://www.allstate.com/serviceupdate",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "https://wisdomtable.ai/"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-18 15:17:40",
-      "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
-      "source": "Hacker News",
-      "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
-      "score": 75,
-      "folder": "2026-11-18_1517_proj_autonoma_os_harvard-researchers-find-ai-coding-agent"
-    },
-    {
-      "timestamp": "2026-11-18 15:17:40",
-      "title": "Google's AI answers reducing search traffic by 40%",
-      "source": "Hacker News",
-      "url": "https://revscope.co/blog/search-seo-geo-2026/",
-      "score": 60,
-      "folder": "2026-11-18_1517_proj_demo_client_google-s-ai-answers-reducing-search-traf"
-    },
     {
       "timestamp": "2026-11-18 23:59:48",
       "title": "AI agents ask better questions than KPMG accountants in audit trial",
@@ -1023,6 +1009,22 @@
       "url": "https://www.allstate.com/serviceupdate",
       "score": 60,
       "folder": "2026-12-16_2350_proj_demo_client_allstate-has-been-attacked-almost-contin"
+    },
+    {
+      "timestamp": "2026-12-17 05:00:17",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "source": "Hacker News",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "score": 60,
+      "folder": "2026-12-17_0500_proj_autonoma_os_gemini-live-1-and-gemini-live-duplex-1"
+    },
+    {
+      "timestamp": "2026-12-17 05:00:17",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "source": "Hacker News",
+      "url": "https://wisdomtable.ai/",
+      "score": 54.2,
+      "folder": "2026-12-17_0500_proj_demo_client_show-hn-i-m-80-and-built-a-wisdom-playgr"
     }
   ]
 }
