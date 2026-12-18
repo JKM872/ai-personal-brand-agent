@@ -231,25 +231,11 @@
     "http://arxiv.org/abs/2612.29065v1",
     "http://arxiv.org/abs/2612.29063v1",
     "https://hamel.dev/blog/posts/benchmarks/",
-    "http://arxiv.org/abs/2612.29450v1"
+    "http://arxiv.org/abs/2612.29450v1",
+    "https://openai.com/index/introducing-gpt-live-1-2/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-20 19:43:43",
-      "title": "Language Models Can Rewrite Their Own Weights",
-      "source": "Hacker News",
-      "url": "https://arxiv.org/abs/2611.21885",
-      "score": 60,
-      "folder": "2026-11-20_1943_proj_autonoma_os_language-models-can-rewrite-their-own-we"
-    },
-    {
-      "timestamp": "2026-11-20 19:43:43",
-      "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
-      "source": "Hacker News",
-      "url": "https://architectlabs.com/blog/frostbite",
-      "score": 60,
-      "folder": "2026-11-20_1943_proj_demo_client_frostbite-a-new-cpu-architecture-discove"
-    },
     {
       "timestamp": "2026-11-21 06:04:22",
       "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
@@ -1033,6 +1019,22 @@
       "url": "http://arxiv.org/abs/2612.29450v1",
       "score": 30,
       "folder": "2026-12-18_1210_proj_demo_client_on-post-hoc-dimensionality-reduction-of-"
+    },
+    {
+      "timestamp": "2026-12-18 21:41:10",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "source": "Hacker News",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "score": 60,
+      "folder": "2026-12-18_2141_proj_autonoma_os_gpt-live-1-2-with-full-duplex-video"
+    },
+    {
+      "timestamp": "2026-12-18 21:41:10",
+      "title": "Gemini Helium",
+      "source": "Hacker News",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "score": 60,
+      "folder": "2026-12-18_2141_proj_demo_client_gemini-helium"
     }
   ]
 }
