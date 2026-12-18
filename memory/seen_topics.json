@@ -229,25 +229,11 @@
     "https://www.anthropic.com/conjectures",
     "http://arxiv.org/abs/2612.27231v1",
     "http://arxiv.org/abs/2612.29065v1",
-    "http://arxiv.org/abs/2612.29063v1"
+    "http://arxiv.org/abs/2612.29063v1",
+    "https://hamel.dev/blog/posts/benchmarks/",
+    "http://arxiv.org/abs/2612.29450v1"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-20 06:14:41",
-      "title": "Should governments slow frontier AI? Jacob Coxon and Robin Hanson debate [video]",
-      "source": "Hacker News",
-      "url": "https://www.youtube.com/watch?v=lwfewYL7X0o",
-      "score": 38.6,
-      "folder": "2026-11-20_0614_proj_autonoma_os_should-governments-slow-frontier-ai-jaco"
-    },
-    {
-      "timestamp": "2026-11-20 06:14:41",
-      "title": "simplexai-labs/linger",
-      "source": "GitHub",
-      "url": "https://github.com/simplexai-labs/linger",
-      "score": 35.5,
-      "folder": "2026-11-20_0614_proj_demo_client_simplexai-labs-linger"
-    },
     {
       "timestamp": "2026-11-20 19:43:43",
       "title": "Language Models Can Rewrite Their Own Weights",
@@ -1031,6 +1017,22 @@
       "url": "http://arxiv.org/abs/2612.29063v1",
       "score": 30,
       "folder": "2026-12-18_0427_proj_demo_client_cryptobench-sc-a-benchmark-for-verifiabl"
+    },
+    {
+      "timestamp": "2026-12-18 12:10:49",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "source": "Hacker News",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "score": 36.7,
+      "folder": "2026-12-18_1210_proj_autonoma_os_lies-damned-lies-and-ai-benchmarks"
+    },
+    {
+      "timestamp": "2026-12-18 12:10:49",
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.29450v1",
+      "score": 30,
+      "folder": "2026-12-18_1210_proj_demo_client_on-post-hoc-dimensionality-reduction-of-"
     }
   ]
 }
