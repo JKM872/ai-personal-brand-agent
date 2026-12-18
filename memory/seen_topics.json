@@ -227,25 +227,11 @@
     "https://github.com/future-agi/omega",
     "https://github.com/xsser/agx",
     "https://www.anthropic.com/conjectures",
-    "http://arxiv.org/abs/2612.27231v1"
+    "http://arxiv.org/abs/2612.27231v1",
+    "http://arxiv.org/abs/2612.29065v1",
+    "http://arxiv.org/abs/2612.29063v1"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-19 20:08:28",
-      "title": "Claude solves two open problems in the physics of black holes",
-      "source": "Hacker News",
-      "url": "https://www.anthropic.com/research/claude-black-hole-physics",
-      "score": 60,
-      "folder": "2026-11-19_2008_proj_autonoma_os_claude-solves-two-open-problems-in-the-p"
-    },
-    {
-      "timestamp": "2026-11-19 20:08:28",
-      "title": "Fuck Your AI Safeguards",
-      "source": "Hacker News",
-      "url": "https://ounapuu.ee/posts/2026/11/19/unsafeguards/",
-      "score": 60,
-      "folder": "2026-11-19_2008_proj_demo_client_fuck-your-ai-safeguards"
-    },
     {
       "timestamp": "2026-11-20 06:14:41",
       "title": "Should governments slow frontier AI? Jacob Coxon and Robin Hanson debate [video]",
@@ -1029,6 +1015,22 @@
       "url": "http://arxiv.org/abs/2612.27231v1",
       "score": 30,
       "folder": "2026-12-17_2152_proj_demo_client_noisy-latent-semantics-matter-pushing-th"
+    },
+    {
+      "timestamp": "2026-12-18 04:27:38",
+      "title": "Stability of deep test-time-training memories: divergence and silent collapse",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.29065v1",
+      "score": 30,
+      "folder": "2026-12-18_0427_proj_autonoma_os_stability-of-deep-test-time-training-mem"
+    },
+    {
+      "timestamp": "2026-12-18 04:27:38",
+      "title": "CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.29063v1",
+      "score": 30,
+      "folder": "2026-12-18_0427_proj_demo_client_cryptobench-sc-a-benchmark-for-verifiabl"
     }
   ]
 }
