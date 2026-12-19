@@ -239,25 +239,11 @@
     "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "http://arxiv.org/abs/2612.29437v1",
     "http://arxiv.org/abs/2612.29424v1",
-    "http://arxiv.org/abs/2612.29421v1"
+    "http://arxiv.org/abs/2612.29421v1",
+    "https://github.com/the-shop/mitnc",
+    "https://github.com/mikutyan4/P-Accept"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-22 14:15:25",
-      "title": "Data Processing Incidents on Inference Providers",
-      "source": "Hacker News",
-      "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
-      "score": 60,
-      "folder": "2026-11-22_1415_proj_autonoma_os_data-processing-incidents-on-inference-p"
-    },
-    {
-      "timestamp": "2026-11-22 14:15:25",
-      "title": "The Mythology of Conscious AI",
-      "source": "Hacker News",
-      "url": "https://www.noemamag.com/the-mythology-of-conscious-ai/",
-      "score": 39.6,
-      "folder": "2026-11-22_1415_proj_demo_client_the-mythology-of-conscious-ai"
-    },
     {
       "timestamp": "2026-11-22 23:22:31",
       "title": "Show HN: I built a game where you are an LLM's subagent",
@@ -1041,6 +1027,22 @@
       "url": "http://arxiv.org/abs/2612.29421v1",
       "score": 30,
       "folder": "2026-12-19_1640_proj_demo_client_tokens-where-it-matters-surprise-driven-"
+    },
+    {
+      "timestamp": "2026-12-19 20:58:15",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "source": "Hacker News",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 60,
+      "folder": "2026-12-19_2058_proj_autonoma_os_mit-no-claude-license-mitnc-1-0"
+    },
+    {
+      "timestamp": "2026-12-19 20:58:15",
+      "title": "mikutyan4/P-Accept",
+      "source": "GitHub",
+      "url": "https://github.com/mikutyan4/P-Accept",
+      "score": 29.2,
+      "folder": "2026-12-19_2058_proj_demo_client_mikutyan4-p-accept"
     }
   ]
 }
