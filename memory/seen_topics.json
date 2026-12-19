@@ -233,25 +233,11 @@
     "https://hamel.dev/blog/posts/benchmarks/",
     "http://arxiv.org/abs/2612.29450v1",
     "https://openai.com/index/introducing-gpt-live-1-2/",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "https://github.com/huizhi-ai/AI-IAM",
+    "http://arxiv.org/abs/2612.29444v1"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-21 06:04:22",
-      "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
-      "source": "Hacker News",
-      "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-      "score": 60,
-      "folder": "2026-11-21_0604_proj_autonoma_os_nasdaq-erases-all-2026-gains-as-ai-sell-"
-    },
-    {
-      "timestamp": "2026-11-21 06:04:22",
-      "title": "Show HN: I made an audio-to-MIDI model 60x more efficient",
-      "source": "Hacker News",
-      "url": "https://kobi.music/research/dettato",
-      "score": 58.7,
-      "folder": "2026-11-21_0604_proj_demo_client_show-hn-i-made-an-audio-to-midi-model-60"
-    },
     {
       "timestamp": "2026-11-21 18:49:10",
       "title": "bookwjitchieni1986/blender-ai-mcp-addon",
@@ -1035,6 +1021,22 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "score": 60,
       "folder": "2026-12-18_2141_proj_demo_client_gemini-helium"
+    },
+    {
+      "timestamp": "2026-12-19 04:21:54",
+      "title": "huizhi-ai/AI-IAM",
+      "source": "GitHub",
+      "url": "https://github.com/huizhi-ai/AI-IAM",
+      "score": 32.7,
+      "folder": "2026-12-19_0421_proj_autonoma_os_huizhi-ai-ai-iam"
+    },
+    {
+      "timestamp": "2026-12-19 04:21:54",
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.29444v1",
+      "score": 30,
+      "folder": "2026-12-19_0421_proj_demo_client_accelerating-video-world-models-at-the-e"
     }
   ]
 }
