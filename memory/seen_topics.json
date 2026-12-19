@@ -235,25 +235,11 @@
     "https://openai.com/index/introducing-gpt-live-1-2/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
     "https://github.com/huizhi-ai/AI-IAM",
-    "http://arxiv.org/abs/2612.29444v1"
+    "http://arxiv.org/abs/2612.29444v1",
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "http://arxiv.org/abs/2612.29437v1"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-21 18:49:10",
-      "title": "bookwjitchieni1986/blender-ai-mcp-addon",
-      "source": "GitHub",
-      "url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon",
-      "score": 46.2,
-      "folder": "2026-11-21_1849_proj_autonoma_os_bookwjitchieni1986-blender-ai-mcp-addon"
-    },
-    {
-      "timestamp": "2026-11-21 18:49:10",
-      "title": "PlayCraft: Designing Engaging Games from Agent Play Experience",
-      "source": "ArXiv",
-      "url": "http://arxiv.org/abs/2611.26624v1",
-      "score": 30,
-      "folder": "2026-11-21_1849_proj_demo_client_playcraft-designing-engaging-games-from-"
-    },
     {
       "timestamp": "2026-11-22 05:40:11",
       "title": "Pandex – Official European Law for AI Agents, over MCP",
@@ -1037,6 +1023,22 @@
       "url": "http://arxiv.org/abs/2612.29444v1",
       "score": 30,
       "folder": "2026-12-19_0421_proj_demo_client_accelerating-video-world-models-at-the-e"
+    },
+    {
+      "timestamp": "2026-12-19 11:38:30",
+      "title": "Expanding our safeguards on AI research",
+      "source": "Hacker News",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "score": 60,
+      "folder": "2026-12-19_1138_proj_autonoma_os_expanding-our-safeguards-on-ai-research"
+    },
+    {
+      "timestamp": "2026-12-19 11:38:30",
+      "title": "Joint Discrete Diffusion",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.29437v1",
+      "score": 30,
+      "folder": "2026-12-19_1138_proj_demo_client_joint-discrete-diffusion"
     }
   ]
 }
