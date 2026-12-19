@@ -237,25 +237,11 @@
     "https://github.com/huizhi-ai/AI-IAM",
     "http://arxiv.org/abs/2612.29444v1",
     "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "http://arxiv.org/abs/2612.29437v1"
+    "http://arxiv.org/abs/2612.29437v1",
+    "http://arxiv.org/abs/2612.29424v1",
+    "http://arxiv.org/abs/2612.29421v1"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-22 05:40:11",
-      "title": "Pandex – Official European Law for AI Agents, over MCP",
-      "source": "Hacker News",
-      "url": "https://www.pandex.io",
-      "score": 29.5,
-      "folder": "2026-11-22_0539_proj_autonoma_os_pandex-official-european-law-for-ai-agen"
-    },
-    {
-      "timestamp": "2026-11-22 05:40:11",
-      "title": "Dodaios/ste80-humanizer",
-      "source": "GitHub",
-      "url": "https://github.com/Dodaios/ste80-humanizer",
-      "score": 25.6,
-      "folder": "2026-11-22_0539_proj_demo_client_dodaios-ste80-humanizer"
-    },
     {
       "timestamp": "2026-11-22 14:15:25",
       "title": "Data Processing Incidents on Inference Providers",
@@ -1039,6 +1025,22 @@
       "url": "http://arxiv.org/abs/2612.29437v1",
       "score": 30,
       "folder": "2026-12-19_1138_proj_demo_client_joint-discrete-diffusion"
+    },
+    {
+      "timestamp": "2026-12-19 16:40:39",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.29424v1",
+      "score": 30,
+      "folder": "2026-12-19_1640_proj_autonoma_os_frontiercutbench-benchmarking-ai-agents-"
+    },
+    {
+      "timestamp": "2026-12-19 16:40:39",
+      "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.29421v1",
+      "score": 30,
+      "folder": "2026-12-19_1640_proj_demo_client_tokens-where-it-matters-surprise-driven-"
     }
   ]
 }

@@ -1,4 +1,4 @@
-# 📊 Nocny Raport Działu Statystycznego (2026-12-19 11:38:30)
+# 📊 Nocny Raport Działu Statystycznego (2026-12-19 16:40:39)
 
 | Styl (Persona) | Opublikowane Posty | Kliknięcia (CTR) | Konwersje / Leady | Wynik Efektywności | Status Alokacji |
 |---|---|---|---|---|---|
