@@ -245,25 +245,11 @@
     "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
     "https://github.com/Bndrwe/bob",
     "https://compute.cheap/models/deepseek-v4-1-flash",
-    "https://github.com/51bodila/awesome-chatgpt-trading"
+    "https://github.com/51bodila/awesome-chatgpt-trading",
+    "https://github.com/mirabase/mirabase",
+    "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-23 23:32:48",
-      "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
-      "source": "Hacker News",
-      "url": "https://z.ai/blog/glm-5.4",
-      "score": 60,
-      "folder": "2026-11-23_2332_proj_autonoma_os_glm-5-4-toward-generalized-coding-with-o"
-    },
-    {
-      "timestamp": "2026-11-23 23:32:48",
-      "title": "MemOnce: A Scalable Memory Architecture for Large Language Models",
-      "source": "ArXiv",
-      "url": "http://arxiv.org/abs/2611.27973v1",
-      "score": 30,
-      "folder": "2026-11-23_2332_proj_demo_client_memonce-a-scalable-memory-architecture-f"
-    },
     {
       "timestamp": "2026-11-24 08:56:18",
       "title": "Language Models Steer on Injected Uncertainty Tokens, but Fail to Self-Monitor In Situ",
@@ -1047,6 +1033,22 @@
       "url": "https://github.com/51bodila/awesome-chatgpt-trading",
       "score": 26.9,
       "folder": "2026-12-20_1146_proj_demo_client_51bodila-awesome-chatgpt-trading"
+    },
+    {
+      "timestamp": "2026-12-20 16:59:02",
+      "title": "mirabase/mirabase",
+      "source": "GitHub",
+      "url": "https://github.com/mirabase/mirabase",
+      "score": 25.4,
+      "folder": "2026-12-20_1658_proj_autonoma_os_mirabase-mirabase"
+    },
+    {
+      "timestamp": "2026-12-20 16:59:02",
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "source": "Hacker News",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "score": 14.2,
+      "folder": "2026-12-20_1658_proj_demo_client_can-archives-remain-open-in-the-age-of-a"
     }
   ]
 }
