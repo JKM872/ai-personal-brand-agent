@@ -243,25 +243,11 @@
     "https://github.com/the-shop/mitnc",
     "https://github.com/mikutyan4/P-Accept",
     "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "https://github.com/Bndrwe/bob"
+    "https://github.com/Bndrwe/bob",
+    "https://compute.cheap/models/deepseek-v4-1-flash",
+    "https://github.com/51bodila/awesome-chatgpt-trading"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-23 06:23:45",
-      "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-      "source": "Hacker News",
-      "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-      "score": 60,
-      "folder": "2026-11-23_0623_proj_autonoma_os_a-beginner-s-guide-to-local-ai-with-inkl"
-    },
-    {
-      "timestamp": "2026-11-23 06:23:45",
-      "title": "Optimal Linear Regression Without a Variance",
-      "source": "ArXiv",
-      "url": "http://arxiv.org/abs/2611.27983v1",
-      "score": 30,
-      "folder": "2026-11-23_0623_proj_demo_client_optimal-linear-regression-without-a-vari"
-    },
     {
       "timestamp": "2026-11-23 23:32:48",
       "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
@@ -1045,6 +1031,22 @@
       "url": "https://github.com/Bndrwe/bob",
       "score": 28.8,
       "folder": "2026-12-20_0401_proj_demo_client_bndrwe-bob"
+    },
+    {
+      "timestamp": "2026-12-20 11:46:11",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "source": "Hacker News",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "score": 60,
+      "folder": "2026-12-20_1146_proj_autonoma_os_cheapest-fastest-uncensored-deepseek-v4-"
+    },
+    {
+      "timestamp": "2026-12-20 11:46:11",
+      "title": "51bodila/awesome-chatgpt-trading",
+      "source": "GitHub",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "score": 26.9,
+      "folder": "2026-12-20_1146_proj_demo_client_51bodila-awesome-chatgpt-trading"
     }
   ]
 }
