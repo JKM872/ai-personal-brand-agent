@@ -247,25 +247,10 @@
     "https://compute.cheap/models/deepseek-v4-1-flash",
     "https://github.com/51bodila/awesome-chatgpt-trading",
     "https://github.com/mirabase/mirabase",
-    "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/"
+    "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+    "https://paul.koeck.dev/writeups/gemini-chat-titles"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-24 08:56:18",
-      "title": "Language Models Steer on Injected Uncertainty Tokens, but Fail to Self-Monitor In Situ",
-      "source": "ArXiv",
-      "url": "http://arxiv.org/abs/2611.31228v1",
-      "score": 45,
-      "folder": "2026-11-24_0856_proj_autonoma_os_language-models-steer-on-injected-uncert"
-    },
-    {
-      "timestamp": "2026-11-24 08:56:18",
-      "title": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents",
-      "source": "ArXiv",
-      "url": "http://arxiv.org/abs/2611.31198v1",
-      "score": 45,
-      "folder": "2026-11-24_0856_proj_demo_client_toolsmith-an-automatic-tool-generation-f"
-    },
     {
       "timestamp": "2026-11-24 22:01:59",
       "title": "LLM agents work for their parent companies, not for you",
@@ -1049,6 +1034,22 @@
       "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
       "score": 14.2,
       "folder": "2026-12-20_1658_proj_demo_client_can-archives-remain-open-in-the-age-of-a"
+    },
+    {
+      "timestamp": "2026-12-20 21:13:54",
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "source": "Hacker News",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "score": 16.3,
+      "folder": "2026-12-20_2113_proj_autonoma_os_i-got-a-live-feed-of-everyone-s-gemini-c"
+    },
+    {
+      "timestamp": "2026-12-20 21:13:54",
+      "title": "sai2fast/zword",
+      "source": "GitHub",
+      "url": "https://github.com/sai2fast/zword",
+      "score": 59.5,
+      "folder": "2026-12-20_2113_proj_demo_client_sai2fast-zword"
     }
   ]
 }
