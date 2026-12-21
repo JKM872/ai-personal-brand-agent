@@ -248,25 +248,11 @@
     "https://github.com/51bodila/awesome-chatgpt-trading",
     "https://github.com/mirabase/mirabase",
     "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-    "https://paul.koeck.dev/writeups/gemini-chat-titles"
+    "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-24 22:01:59",
-      "title": "LLM agents work for their parent companies, not for you",
-      "source": "Hacker News",
-      "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
-      "score": 75,
-      "folder": "2026-11-24_2201_proj_autonoma_os_llm-agents-work-for-their-parent-compani"
-    },
-    {
-      "timestamp": "2026-11-24 22:01:59",
-      "title": "A training engine for your local model, using your idle compute",
-      "source": "Hacker News",
-      "url": "https://github.com/sous-labs/songe",
-      "score": 39.9,
-      "folder": "2026-11-24_2201_proj_demo_client_a-training-engine-for-your-local-model-u"
-    },
     {
       "timestamp": "2026-11-25 07:32:45",
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -1050,6 +1036,22 @@
       "url": "https://github.com/sai2fast/zword",
       "score": 59.5,
       "folder": "2026-12-20_2113_proj_demo_client_sai2fast-zword"
+    },
+    {
+      "timestamp": "2026-12-21 04:35:09",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "source": "Hacker News",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "score": 60,
+      "folder": "2026-12-21_0435_proj_autonoma_os_anthropic-s-endgame-ai-guardrails-enforc"
+    },
+    {
+      "timestamp": "2026-12-21 04:35:09",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "source": "Hacker News",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "score": 55.0,
+      "folder": "2026-12-21_0435_proj_demo_client_anthropic-to-block-claude-from-being-use"
     }
   ]
 }
