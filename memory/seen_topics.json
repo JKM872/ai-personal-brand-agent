@@ -250,25 +250,11 @@
     "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
     "https://paul.koeck.dev/writeups/gemini-chat-titles",
     "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-    "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+    "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "https://words.filippo.io/yubikey-agent-pqc/"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-25 07:32:45",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "source": "Hacker News",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-      "score": 60,
-      "folder": "2026-11-25_0732_proj_autonoma_os_gpt-6-models-demonstrate-intrinsic-prote"
-    },
-    {
-      "timestamp": "2026-11-25 07:32:45",
-      "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
-      "source": "Hacker News",
-      "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
-      "score": 54.4,
-      "folder": "2026-11-25_0732_proj_demo_client_models-can-communicate-via-inference-ser"
-    },
     {
       "timestamp": "2026-11-25 21:16:32",
       "title": "CoT-Proxy: Cross-Format Transfer for Distilling Long-Horizon Policies",
@@ -1052,6 +1038,22 @@
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
       "score": 55.0,
       "folder": "2026-12-21_0435_proj_demo_client_anthropic-to-block-claude-from-being-use"
+    },
+    {
+      "timestamp": "2026-12-21 14:32:06",
+      "title": "Unexpected goal drift during use of an internal model",
+      "source": "Hacker News",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "score": 60,
+      "folder": "2026-12-21_1432_proj_autonoma_os_unexpected-goal-drift-during-use-of-an-i"
+    },
+    {
+      "timestamp": "2026-12-21 14:32:06",
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "source": "Hacker News",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "score": 53.8,
+      "folder": "2026-12-21_1432_proj_demo_client_yubikey-agent-now-with-post-quantum-ssh-"
     }
   ]
 }
