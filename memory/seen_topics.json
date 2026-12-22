@@ -254,25 +254,11 @@
     "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
     "https://words.filippo.io/yubikey-agent-pqc/",
     "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-    "https://commontraces.org/"
+    "https://commontraces.org/",
+    "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-26 07:22:01",
-      "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
-      "source": "Hacker News",
-      "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
-      "score": 60,
-      "folder": "2026-11-26_0721_proj_autonoma_os_gpt-6-2-astra-is-the-first-model-to-beat"
-    },
-    {
-      "timestamp": "2026-11-26 07:22:01",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "source": "Hacker News",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "score": 60,
-      "folder": "2026-11-26_0721_proj_demo_client_the-new-york-times-warns-photographers-n"
-    },
     {
       "timestamp": "2026-11-26 21:04:56",
       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
@@ -1056,6 +1042,22 @@
       "url": "https://commontraces.org/",
       "score": 67.3,
       "folder": "2026-12-22_0010_proj_demo_client_upload-your-agent-logs-to-accelerate-ope"
+    },
+    {
+      "timestamp": "2026-12-22 13:39:39",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "source": "Hacker News",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "score": 60,
+      "folder": "2026-12-22_1339_proj_autonoma_os_claude-won-t-finish-an-xss-audit-on-my-o"
+    },
+    {
+      "timestamp": "2026-12-22 13:39:39",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "source": "Hacker News",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "score": 60,
+      "folder": "2026-12-22_1339_proj_demo_client_deepseek-prices-may-be-causing-anthropic"
     }
   ]
 }
