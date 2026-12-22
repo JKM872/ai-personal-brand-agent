@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-12-22 00:10:25",
+  "mode": "dry_run",
+  "topic": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+  "dispatches": {
+    "website_article": "AWAITING_APPROVAL",
+    "linkedin": "AWAITING_APPROVAL",
+    "webhook": "AWAITING_APPROVAL",
+    "telegram": "AWAITING_APPROVAL",
+    "newsletter": "AWAITING_APPROVAL"
+  },
+  "status_summary": "GOTOWE W KOLEJCE — czeka na akceptację człowieka (python approve.py list)"
+}

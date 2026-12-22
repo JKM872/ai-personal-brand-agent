@@ -252,25 +252,11 @@
     "https://danclark.org/blog/anthropic-verified-ai-guardrails",
     "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
     "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-    "https://words.filippo.io/yubikey-agent-pqc/"
+    "https://words.filippo.io/yubikey-agent-pqc/",
+    "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "https://commontraces.org/"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-25 21:16:32",
-      "title": "CoT-Proxy: Cross-Format Transfer for Distilling Long-Horizon Policies",
-      "source": "ArXiv",
-      "url": "http://arxiv.org/abs/2611.33148v1",
-      "score": 45,
-      "folder": "2026-11-25_2116_proj_autonoma_os_cot-proxy-cross-format-transfer-for-dist"
-    },
-    {
-      "timestamp": "2026-11-25 21:16:32",
-      "title": "A Bias in Disguise: Tiny Gradient Edits Stop a Small Language Model's Thinking Loops and Complement a Frontier Model's Weight Edit",
-      "source": "ArXiv",
-      "url": "http://arxiv.org/abs/2611.33133v1",
-      "score": 45,
-      "folder": "2026-11-25_2116_proj_demo_client_a-bias-in-disguise-tiny-gradient-edits-s"
-    },
     {
       "timestamp": "2026-11-26 07:22:01",
       "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
@@ -1054,6 +1040,22 @@
       "url": "https://words.filippo.io/yubikey-agent-pqc/",
       "score": 53.8,
       "folder": "2026-12-21_1432_proj_demo_client_yubikey-agent-now-with-post-quantum-ssh-"
+    },
+    {
+      "timestamp": "2026-12-22 00:10:25",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "source": "Hacker News",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "score": 75,
+      "folder": "2026-12-22_0010_proj_autonoma_os_4k-malicious-agent-skills-on-skills-sh-d"
+    },
+    {
+      "timestamp": "2026-12-22 00:10:25",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "source": "Hacker News",
+      "url": "https://commontraces.org/",
+      "score": 67.3,
+      "folder": "2026-12-22_0010_proj_demo_client_upload-your-agent-logs-to-accelerate-ope"
     }
   ]
 }
