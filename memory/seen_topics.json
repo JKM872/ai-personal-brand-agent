@@ -262,25 +262,11 @@
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
     "https://github.com/rustyardorg/rustyard",
     "http://arxiv.org/abs/2612.37735v1",
-    "http://arxiv.org/abs/2612.37731v1"
+    "http://arxiv.org/abs/2612.37731v1",
+    "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "https://github.com/erfanzar/inferrex"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-28 06:51:01",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "source": "Hacker News",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "score": 60,
-      "folder": "2026-11-28_0650_proj_autonoma_os_google-s-deepcrossattention-achieves-com"
-    },
-    {
-      "timestamp": "2026-11-28 06:51:01",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "source": "Hacker News",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "score": 60,
-      "folder": "2026-11-28_0650_proj_demo_client_gpt-6-2-astra-solves-a-historical-myster"
-    },
     {
       "timestamp": "2026-11-28 19:40:31",
       "title": "Claude Code sabotage: preliminary benchmarking",
@@ -1064,6 +1050,22 @@
       "url": "http://arxiv.org/abs/2612.37731v1",
       "score": 30,
       "folder": "2026-12-23_1317_proj_demo_client_farm-cost-effective-compiler-bug-detecti"
+    },
+    {
+      "timestamp": "2026-12-23 22:39:48",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "source": "Hacker News",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "score": 60,
+      "folder": "2026-12-23_2239_proj_autonoma_os_show-hn-tracking-hn-sentiment-on-ai-labs"
+    },
+    {
+      "timestamp": "2026-12-23 22:39:48",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "source": "Hacker News",
+      "url": "https://github.com/erfanzar/inferrex",
+      "score": 60,
+      "folder": "2026-12-23_2239_proj_demo_client_show-hn-inferrax-rust-and-metal-4-1-llm-"
     }
   ]
 }
