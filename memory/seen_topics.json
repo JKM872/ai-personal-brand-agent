@@ -260,25 +260,11 @@
     "https://mistral.ai/news/mistral-discovery/",
     "https://skepticalscience.com/ai-worse-for-climate.html",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-    "https://github.com/rustyardorg/rustyard"
+    "https://github.com/rustyardorg/rustyard",
+    "http://arxiv.org/abs/2612.37735v1",
+    "http://arxiv.org/abs/2612.37731v1"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-27 20:49:38",
-      "title": "Group chat where your AI talks behind your back",
-      "source": "Hacker News",
-      "url": "https://construct22.com/",
-      "score": 60,
-      "folder": "2026-11-27_2049_proj_autonoma_os_group-chat-where-your-ai-talks-behind-yo"
-    },
-    {
-      "timestamp": "2026-11-27 20:49:38",
-      "title": "Claude sabotaging ML research tasks?",
-      "source": "Hacker News",
-      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-      "score": 60,
-      "folder": "2026-11-27_2049_proj_demo_client_claude-sabotaging-ml-research-tasks"
-    },
     {
       "timestamp": "2026-11-28 06:51:01",
       "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
@@ -1062,6 +1048,22 @@
       "url": "https://github.com/rustyardorg/rustyard",
       "score": 37.2,
       "folder": "2026-12-23_0512_proj_demo_client_rustyardorg-rustyard"
+    },
+    {
+      "timestamp": "2026-12-23 13:17:32",
+      "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.37735v1",
+      "score": 30,
+      "folder": "2026-12-23_1317_proj_autonoma_os_demographic-bias-in-text-to-image-genera"
+    },
+    {
+      "timestamp": "2026-12-23 13:17:32",
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.37731v1",
+      "score": 30,
+      "folder": "2026-12-23_1317_proj_demo_client_farm-cost-effective-compiler-bug-detecti"
     }
   ]
 }
