@@ -1,6 +1,6 @@
 # ⚡ Autonoma AI — Centrum Dowodzenia (12-Agent Workforce OS)
 
-> **Ostatni cykl:** `2026-12-22 22:49:41`  
+> **Ostatni cykl:** `2026-12-23 05:12:12`  
 > **Silnik AI:** `🟡 Wbudowany Silnik Syntezy (Wklej klucz w config/accounts.json lub w Panelu WWW)`  
 > **Obsłużone projekty klientów (Multi-Tenant):** `2`  
 > **Koszt infrastruktury:** `0,00 PLN`  
@@ -11,39 +11,39 @@
 
 ### 🚀 Projekt: **Autonoma AI (Główna Platforma)** (`proj_autonoma_os`)
 * **Domena:** https://twoja-domena.pl | **Kategoria:** SaaS & AI Workforce Platform
-* **Wybrany styl (Multi-Armed Bandit):** `kontrowersyjny_ekspert` | **Status Bramki CMS:** `AWAITING_APPROVAL`
-* **Folder paczki 10 kanałów:** [`queue/2026-12-22_2249_proj_autonoma_os_mistral-discovery-frontier-ai-in-the-han/`](queue/2026-12-22_2249_proj_autonoma_os_mistral-discovery-frontier-ai-in-the-han)
+* **Wybrany styl (Multi-Armed Bandit):** `case_study` | **Status Bramki CMS:** `AWAITING_APPROVAL`
+* **Folder paczki 10 kanałów:** [`queue/2026-12-23_0512_proj_autonoma_os_google-got-gemini-back-to-the-frontier/`](queue/2026-12-23_0512_proj_autonoma_os_google-got-gemini-back-to-the-frontier)
 
 | # | Kanał / Format | Plik w Kolejce | Odpowiedzialny Pracownik AI |
 |---|---|---|---|
-| 1 | **Artykuł Blogowy SEO & GEO** | [`0_WEBSITE_SEO_ARTICLE.md`](queue/2026-12-22_2249_proj_autonoma_os_mistral-discovery-frontier-ai-in-the-han/0_WEBSITE_SEO_ARTICLE.md) | Pracownik #2 (Architekt SEO & GEO) |
-| 2 | **Post Ekspercki LinkedIn** | [`1_LINKEDIN_POST.md`](queue/2026-12-22_2249_proj_autonoma_os_mistral-discovery-frontier-ai-in-the-han/1_LINKEDIN_POST.md) | Pracownik #3 (Ghostwriter LinkedIn) |
-| 3 | **Karuzela LinkedIn PDF (5 Slajdów)** | [`2_LINKEDIN_CAROUSEL.md`](queue/2026-12-22_2249_proj_autonoma_os_mistral-discovery-frontier-ai-in-the-han/2_LINKEDIN_CAROUSEL.md) | Pracownik #3 (Projektant Karuzel) |
-| 4 | **Wątek X / Twitter + 1. Komentarz UTM** | [`3_TWITTER_THREAD.md`](queue/2026-12-22_2249_proj_autonoma_os_mistral-discovery-frontier-ai-in-the-han/3_TWITTER_THREAD.md) | Pracownik #4 & #10 (Strateg X) |
-| 5 | **Strategia Własnej Grupy (FB / Discord)** | [`8_COMMUNITY_GROUP_PLAN.md`](queue/2026-12-22_2249_proj_autonoma_os_mistral-discovery-frontier-ai-in-the-han/8_COMMUNITY_GROUP_PLAN.md) | Pracownik #5 (Manager Społeczności) |
-| 6 | **Kampania Micro-Budget Ads (0-20 zł)** | [`9_MICRO_ADS_CAMPAIGN.md`](queue/2026-12-22_2249_proj_autonoma_os_mistral-discovery-frontier-ai-in-the-han/9_MICRO_ADS_CAMPAIGN.md) | Pracownik #6 (Inżynier Performance Ads) |
-| 7 | **Pozyskiwanie Klientów B2B (SDR DM)** | [`10_B2B_OUTREACH_SDR.md`](queue/2026-12-22_2249_proj_autonoma_os_mistral-discovery-frontier-ai-in-the-han/10_B2B_OUTREACH_SDR.md) | Pracownik #7 (Specjalista B2B Outreach) |
-| 8 | **Wydanie Newslettera (Brevo / Resend)** | [`4_NEWSLETTER_EDITION.md`](queue/2026-12-22_2249_proj_autonoma_os_mistral-discovery-frontier-ai-in-the-han/4_NEWSLETTER_EDITION.md) | Pracownik #8 (Redaktor Newslettera) |
-| 9 | **Scenariusz Wideo 60s (Shorts / Reels)** | [`5_VIDEO_SHORTS_SCRIPT.md`](queue/2026-12-22_2249_proj_autonoma_os_mistral-discovery-frontier-ai-in-the-han/5_VIDEO_SHORTS_SCRIPT.md) | Pracownik #9 (Reżyser Wideo Shorts) |
-| 10 | **Kod Schema.org JSON-LD & Webhook** | [`6_GITHUB_SNIPPET.py`](queue/2026-12-22_2249_proj_autonoma_os_mistral-discovery-frontier-ai-in-the-han/6_GITHUB_SNIPPET.py) | Pracownik #12 (Inżynier Integracji CMS) |
+| 1 | **Artykuł Blogowy SEO & GEO** | [`0_WEBSITE_SEO_ARTICLE.md`](queue/2026-12-23_0512_proj_autonoma_os_google-got-gemini-back-to-the-frontier/0_WEBSITE_SEO_ARTICLE.md) | Pracownik #2 (Architekt SEO & GEO) |
+| 2 | **Post Ekspercki LinkedIn** | [`1_LINKEDIN_POST.md`](queue/2026-12-23_0512_proj_autonoma_os_google-got-gemini-back-to-the-frontier/1_LINKEDIN_POST.md) | Pracownik #3 (Ghostwriter LinkedIn) |
+| 3 | **Karuzela LinkedIn PDF (5 Slajdów)** | [`2_LINKEDIN_CAROUSEL.md`](queue/2026-12-23_0512_proj_autonoma_os_google-got-gemini-back-to-the-frontier/2_LINKEDIN_CAROUSEL.md) | Pracownik #3 (Projektant Karuzel) |
+| 4 | **Wątek X / Twitter + 1. Komentarz UTM** | [`3_TWITTER_THREAD.md`](queue/2026-12-23_0512_proj_autonoma_os_google-got-gemini-back-to-the-frontier/3_TWITTER_THREAD.md) | Pracownik #4 & #10 (Strateg X) |
+| 5 | **Strategia Własnej Grupy (FB / Discord)** | [`8_COMMUNITY_GROUP_PLAN.md`](queue/2026-12-23_0512_proj_autonoma_os_google-got-gemini-back-to-the-frontier/8_COMMUNITY_GROUP_PLAN.md) | Pracownik #5 (Manager Społeczności) |
+| 6 | **Kampania Micro-Budget Ads (0-20 zł)** | [`9_MICRO_ADS_CAMPAIGN.md`](queue/2026-12-23_0512_proj_autonoma_os_google-got-gemini-back-to-the-frontier/9_MICRO_ADS_CAMPAIGN.md) | Pracownik #6 (Inżynier Performance Ads) |
+| 7 | **Pozyskiwanie Klientów B2B (SDR DM)** | [`10_B2B_OUTREACH_SDR.md`](queue/2026-12-23_0512_proj_autonoma_os_google-got-gemini-back-to-the-frontier/10_B2B_OUTREACH_SDR.md) | Pracownik #7 (Specjalista B2B Outreach) |
+| 8 | **Wydanie Newslettera (Brevo / Resend)** | [`4_NEWSLETTER_EDITION.md`](queue/2026-12-23_0512_proj_autonoma_os_google-got-gemini-back-to-the-frontier/4_NEWSLETTER_EDITION.md) | Pracownik #8 (Redaktor Newslettera) |
+| 9 | **Scenariusz Wideo 60s (Shorts / Reels)** | [`5_VIDEO_SHORTS_SCRIPT.md`](queue/2026-12-23_0512_proj_autonoma_os_google-got-gemini-back-to-the-frontier/5_VIDEO_SHORTS_SCRIPT.md) | Pracownik #9 (Reżyser Wideo Shorts) |
+| 10 | **Kod Schema.org JSON-LD & Webhook** | [`6_GITHUB_SNIPPET.py`](queue/2026-12-23_0512_proj_autonoma_os_google-got-gemini-back-to-the-frontier/6_GITHUB_SNIPPET.py) | Pracownik #12 (Inżynier Integracji CMS) |
 
 ### 🚀 Projekt: **InvoicePulse AI (Klient Subskrypcyjny #1)** (`proj_demo_client`)
 * **Domena:** https://invoicepulse-demo.com | **Kategoria:** Fintech & Automatyzacja B2B
-* **Wybrany styl (Multi-Armed Bandit):** `analityk_danych` | **Status Bramki CMS:** `AWAITING_APPROVAL`
-* **Folder paczki 10 kanałów:** [`queue/2026-12-22_2249_proj_demo_client_ai-is-worse-for-the-climate-than-previou/`](queue/2026-12-22_2249_proj_demo_client_ai-is-worse-for-the-climate-than-previou)
+* **Wybrany styl (Multi-Armed Bandit):** `kontrowersyjny_ekspert` | **Status Bramki CMS:** `AWAITING_APPROVAL`
+* **Folder paczki 10 kanałów:** [`queue/2026-12-23_0512_proj_demo_client_rustyardorg-rustyard/`](queue/2026-12-23_0512_proj_demo_client_rustyardorg-rustyard)
 
 | # | Kanał / Format | Plik w Kolejce | Odpowiedzialny Pracownik AI |
 |---|---|---|---|
-| 1 | **Artykuł Blogowy SEO & GEO** | [`0_WEBSITE_SEO_ARTICLE.md`](queue/2026-12-22_2249_proj_demo_client_ai-is-worse-for-the-climate-than-previou/0_WEBSITE_SEO_ARTICLE.md) | Pracownik #2 (Architekt SEO & GEO) |
-| 2 | **Post Ekspercki LinkedIn** | [`1_LINKEDIN_POST.md`](queue/2026-12-22_2249_proj_demo_client_ai-is-worse-for-the-climate-than-previou/1_LINKEDIN_POST.md) | Pracownik #3 (Ghostwriter LinkedIn) |
-| 3 | **Karuzela LinkedIn PDF (5 Slajdów)** | [`2_LINKEDIN_CAROUSEL.md`](queue/2026-12-22_2249_proj_demo_client_ai-is-worse-for-the-climate-than-previou/2_LINKEDIN_CAROUSEL.md) | Pracownik #3 (Projektant Karuzel) |
-| 4 | **Wątek X / Twitter + 1. Komentarz UTM** | [`3_TWITTER_THREAD.md`](queue/2026-12-22_2249_proj_demo_client_ai-is-worse-for-the-climate-than-previou/3_TWITTER_THREAD.md) | Pracownik #4 & #10 (Strateg X) |
-| 5 | **Strategia Własnej Grupy (FB / Discord)** | [`8_COMMUNITY_GROUP_PLAN.md`](queue/2026-12-22_2249_proj_demo_client_ai-is-worse-for-the-climate-than-previou/8_COMMUNITY_GROUP_PLAN.md) | Pracownik #5 (Manager Społeczności) |
-| 6 | **Kampania Micro-Budget Ads (0-20 zł)** | [`9_MICRO_ADS_CAMPAIGN.md`](queue/2026-12-22_2249_proj_demo_client_ai-is-worse-for-the-climate-than-previou/9_MICRO_ADS_CAMPAIGN.md) | Pracownik #6 (Inżynier Performance Ads) |
-| 7 | **Pozyskiwanie Klientów B2B (SDR DM)** | [`10_B2B_OUTREACH_SDR.md`](queue/2026-12-22_2249_proj_demo_client_ai-is-worse-for-the-climate-than-previou/10_B2B_OUTREACH_SDR.md) | Pracownik #7 (Specjalista B2B Outreach) |
-| 8 | **Wydanie Newslettera (Brevo / Resend)** | [`4_NEWSLETTER_EDITION.md`](queue/2026-12-22_2249_proj_demo_client_ai-is-worse-for-the-climate-than-previou/4_NEWSLETTER_EDITION.md) | Pracownik #8 (Redaktor Newslettera) |
-| 9 | **Scenariusz Wideo 60s (Shorts / Reels)** | [`5_VIDEO_SHORTS_SCRIPT.md`](queue/2026-12-22_2249_proj_demo_client_ai-is-worse-for-the-climate-than-previou/5_VIDEO_SHORTS_SCRIPT.md) | Pracownik #9 (Reżyser Wideo Shorts) |
-| 10 | **Kod Schema.org JSON-LD & Webhook** | [`6_GITHUB_SNIPPET.py`](queue/2026-12-22_2249_proj_demo_client_ai-is-worse-for-the-climate-than-previou/6_GITHUB_SNIPPET.py) | Pracownik #12 (Inżynier Integracji CMS) |
+| 1 | **Artykuł Blogowy SEO & GEO** | [`0_WEBSITE_SEO_ARTICLE.md`](queue/2026-12-23_0512_proj_demo_client_rustyardorg-rustyard/0_WEBSITE_SEO_ARTICLE.md) | Pracownik #2 (Architekt SEO & GEO) |
+| 2 | **Post Ekspercki LinkedIn** | [`1_LINKEDIN_POST.md`](queue/2026-12-23_0512_proj_demo_client_rustyardorg-rustyard/1_LINKEDIN_POST.md) | Pracownik #3 (Ghostwriter LinkedIn) |
+| 3 | **Karuzela LinkedIn PDF (5 Slajdów)** | [`2_LINKEDIN_CAROUSEL.md`](queue/2026-12-23_0512_proj_demo_client_rustyardorg-rustyard/2_LINKEDIN_CAROUSEL.md) | Pracownik #3 (Projektant Karuzel) |
+| 4 | **Wątek X / Twitter + 1. Komentarz UTM** | [`3_TWITTER_THREAD.md`](queue/2026-12-23_0512_proj_demo_client_rustyardorg-rustyard/3_TWITTER_THREAD.md) | Pracownik #4 & #10 (Strateg X) |
+| 5 | **Strategia Własnej Grupy (FB / Discord)** | [`8_COMMUNITY_GROUP_PLAN.md`](queue/2026-12-23_0512_proj_demo_client_rustyardorg-rustyard/8_COMMUNITY_GROUP_PLAN.md) | Pracownik #5 (Manager Społeczności) |
+| 6 | **Kampania Micro-Budget Ads (0-20 zł)** | [`9_MICRO_ADS_CAMPAIGN.md`](queue/2026-12-23_0512_proj_demo_client_rustyardorg-rustyard/9_MICRO_ADS_CAMPAIGN.md) | Pracownik #6 (Inżynier Performance Ads) |
+| 7 | **Pozyskiwanie Klientów B2B (SDR DM)** | [`10_B2B_OUTREACH_SDR.md`](queue/2026-12-23_0512_proj_demo_client_rustyardorg-rustyard/10_B2B_OUTREACH_SDR.md) | Pracownik #7 (Specjalista B2B Outreach) |
+| 8 | **Wydanie Newslettera (Brevo / Resend)** | [`4_NEWSLETTER_EDITION.md`](queue/2026-12-23_0512_proj_demo_client_rustyardorg-rustyard/4_NEWSLETTER_EDITION.md) | Pracownik #8 (Redaktor Newslettera) |
+| 9 | **Scenariusz Wideo 60s (Shorts / Reels)** | [`5_VIDEO_SHORTS_SCRIPT.md`](queue/2026-12-23_0512_proj_demo_client_rustyardorg-rustyard/5_VIDEO_SHORTS_SCRIPT.md) | Pracownik #9 (Reżyser Wideo Shorts) |
+| 10 | **Kod Schema.org JSON-LD & Webhook** | [`6_GITHUB_SNIPPET.py`](queue/2026-12-23_0512_proj_demo_client_rustyardorg-rustyard/6_GITHUB_SNIPPET.py) | Pracownik #12 (Inżynier Integracji CMS) |
 
 ## 💼 Lejek leadów
 

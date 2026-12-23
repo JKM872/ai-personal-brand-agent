@@ -258,25 +258,11 @@
     "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
     "https://mistral.ai/news/mistral-discovery/",
-    "https://skepticalscience.com/ai-worse-for-climate.html"
+    "https://skepticalscience.com/ai-worse-for-climate.html",
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "https://github.com/rustyardorg/rustyard"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-27 07:18:24",
-      "title": "AI made self-hosting fun again",
-      "source": "Hacker News",
-      "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "score": 60,
-      "folder": "2026-11-27_0718_proj_autonoma_os_ai-made-self-hosting-fun-again"
-    },
-    {
-      "timestamp": "2026-11-27 07:18:24",
-      "title": "pierridotite/mobile-agent-testers",
-      "source": "GitHub",
-      "url": "https://github.com/pierridotite/mobile-agent-testers",
-      "score": 40.4,
-      "folder": "2026-11-27_0718_proj_demo_client_pierridotite-mobile-agent-testers"
-    },
     {
       "timestamp": "2026-11-27 20:49:38",
       "title": "Group chat where your AI talks behind your back",
@@ -1060,6 +1046,22 @@
       "url": "https://skepticalscience.com/ai-worse-for-climate.html",
       "score": 52.0,
       "folder": "2026-12-22_2249_proj_demo_client_ai-is-worse-for-the-climate-than-previou"
+    },
+    {
+      "timestamp": "2026-12-23 05:12:15",
+      "title": "Google got Gemini back to the frontier",
+      "source": "Hacker News",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "score": 60,
+      "folder": "2026-12-23_0512_proj_autonoma_os_google-got-gemini-back-to-the-frontier"
+    },
+    {
+      "timestamp": "2026-12-23 05:12:15",
+      "title": "rustyardorg/rustyard",
+      "source": "GitHub",
+      "url": "https://github.com/rustyardorg/rustyard",
+      "score": 37.2,
+      "folder": "2026-12-23_0512_proj_demo_client_rustyardorg-rustyard"
     }
   ]
 }
