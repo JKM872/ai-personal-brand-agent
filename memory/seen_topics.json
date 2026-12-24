@@ -268,25 +268,11 @@
     "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
     "https://micjm.com/blog/opus-5.6-most-condescending/",
     "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-    "https://thinkingmachines.ai/news/inkling-interaction/"
+    "https://thinkingmachines.ai/news/inkling-interaction/",
+    "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "https://github.com/PycKamil/skyfall"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-29 20:04:33",
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "source": "Hacker News",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "score": 75,
-      "folder": "2026-11-29_2004_proj_autonoma_os_google-antigravity-acp-using-custom-agen"
-    },
-    {
-      "timestamp": "2026-11-29 20:04:33",
-      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-      "source": "Hacker News",
-      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
-      "score": 51.6,
-      "folder": "2026-11-29_2004_proj_demo_client_the-m-vave-fm-1-fm-synthesizer-and-the-s"
-    },
     {
       "timestamp": "2026-11-30 06:53:59",
       "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
@@ -1070,6 +1056,22 @@
       "url": "https://thinkingmachines.ai/news/inkling-interaction/",
       "score": 31.1,
       "folder": "2026-12-24_1327_proj_demo_client_new-inkling-interaction-model"
+    },
+    {
+      "timestamp": "2026-12-24 22:35:00",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "source": "Hacker News",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "score": 60,
+      "folder": "2026-12-24_2234_proj_autonoma_os_open-source-ai-backers-are-organizing-fo"
+    },
+    {
+      "timestamp": "2026-12-24 22:35:00",
+      "title": "PycKamil/skyfall",
+      "source": "GitHub",
+      "url": "https://github.com/PycKamil/skyfall",
+      "score": 41.3,
+      "folder": "2026-12-24_2234_proj_demo_client_pyckamil-skyfall"
     }
   ]
 }

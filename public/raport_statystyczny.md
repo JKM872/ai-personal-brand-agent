@@ -1,10 +1,10 @@
-# 📊 Nocny Raport Działu Statystycznego (2026-12-24 13:27:17)
+# 📊 Nocny Raport Działu Statystycznego (2026-12-24 22:35:00)
 
 | Styl (Persona) | Opublikowane Posty | Kliknięcia (CTR) | Konwersje / Leady | Wynik Efektywności | Status Alokacji |
 |---|---|---|---|---|---|
 | **analityk_danych** | 1 | 0 | 0 | **1.0 pkt** | 🟢 Priorytet (Większość ruchu) |
 | **case_study** | 1 | 0 | 0 | **1.0 pkt** | 🟡 Testowanie (20% eksploracji) |
-| **kontrowersyjny_ekspert** | 2 | 0 | 0 | **1.0 pkt** | 🟡 Testowanie (20% eksploracji) |
+| **kontrowersyjny_ekspert** | 1 | 0 | 0 | **1.0 pkt** | 🟡 Testowanie (20% eksploracji) |
 
 ---
 ### 💡 Werdykt Analityka AI:
