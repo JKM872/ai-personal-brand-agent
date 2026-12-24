@@ -264,25 +264,11 @@
     "http://arxiv.org/abs/2612.37735v1",
     "http://arxiv.org/abs/2612.37731v1",
     "https://www.adriankrebs.ch/hn-lab-sentiment/",
-    "https://github.com/erfanzar/inferrex"
+    "https://github.com/erfanzar/inferrex",
+    "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "https://micjm.com/blog/opus-5.6-most-condescending/"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-28 19:40:31",
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "source": "Hacker News",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "score": 60,
-      "folder": "2026-11-28_1940_proj_autonoma_os_claude-code-sabotage-preliminary-benchma"
-    },
-    {
-      "timestamp": "2026-11-28 19:40:31",
-      "title": "Silently degrading the model's capabilities IS sabotage",
-      "source": "Hacker News",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-      "score": 60,
-      "folder": "2026-11-28_1940_proj_demo_client_silently-degrading-the-model-s-capabilit"
-    },
     {
       "timestamp": "2026-11-29 06:12:45",
       "title": "nexu-io/opengame",
@@ -1066,6 +1052,22 @@
       "url": "https://github.com/erfanzar/inferrex",
       "score": 60,
       "folder": "2026-12-23_2239_proj_demo_client_show-hn-inferrax-rust-and-metal-4-1-llm-"
+    },
+    {
+      "timestamp": "2026-12-24 05:18:27",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "source": "Hacker News",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "score": 63.2,
+      "folder": "2026-12-24_0518_proj_autonoma_os_firecracker-vs-gvisor-for-ai-agent-sandb"
+    },
+    {
+      "timestamp": "2026-12-24 05:18:27",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "source": "Hacker News",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "score": 60,
+      "folder": "2026-12-24_0518_proj_demo_client_opus-5-6-passes-opus-5-5-as-most-condesc"
     }
   ]
 }
