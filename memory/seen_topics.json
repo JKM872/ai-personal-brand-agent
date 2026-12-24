@@ -266,25 +266,11 @@
     "https://www.adriankrebs.ch/hn-lab-sentiment/",
     "https://github.com/erfanzar/inferrex",
     "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-    "https://micjm.com/blog/opus-5.6-most-condescending/"
+    "https://micjm.com/blog/opus-5.6-most-condescending/",
+    "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "https://thinkingmachines.ai/news/inkling-interaction/"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-29 06:12:45",
-      "title": "nexu-io/opengame",
-      "source": "GitHub",
-      "url": "https://github.com/nexu-io/opengame",
-      "score": 45.8,
-      "folder": "2026-11-29_0612_proj_autonoma_os_nexu-io-opengame"
-    },
-    {
-      "timestamp": "2026-11-29 06:12:45",
-      "title": "w01fb0ss/PiBot",
-      "source": "GitHub",
-      "url": "https://github.com/w01fb0ss/PiBot",
-      "score": 32.2,
-      "folder": "2026-11-29_0612_proj_demo_client_w01fb0ss-pibot"
-    },
     {
       "timestamp": "2026-11-29 20:04:33",
       "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
@@ -1068,6 +1054,22 @@
       "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
       "score": 60,
       "folder": "2026-12-24_0518_proj_demo_client_opus-5-6-passes-opus-5-5-as-most-condesc"
+    },
+    {
+      "timestamp": "2026-12-24 13:27:17",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "source": "Hacker News",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "score": 75,
+      "folder": "2026-12-24_1327_proj_autonoma_os_jensen-huang-says-nvidia-will-now-be-a-f"
+    },
+    {
+      "timestamp": "2026-12-24 13:27:17",
+      "title": "New Inkling Interaction Model",
+      "source": "Hacker News",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "score": 31.1,
+      "folder": "2026-12-24_1327_proj_demo_client_new-inkling-interaction-model"
     }
   ]
 }
