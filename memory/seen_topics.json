@@ -274,25 +274,11 @@
     "https://github.com/yetone/alma",
     "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
     "http://arxiv.org/abs/2612.41455v1",
-    "http://arxiv.org/abs/2612.41454v1"
+    "http://arxiv.org/abs/2612.41454v1",
+    "https://docs.inference.coop/",
+    "http://arxiv.org/abs/2612.41450v1"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-02 01:33:37",
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "source": "Hacker News",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "score": 60,
-      "folder": "2026-12-02_0133_proj_autonoma_os_amazon-ergo-a-fast-cost-effective-open-w"
-    },
-    {
-      "timestamp": "2026-12-02 01:33:37",
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "source": "Hacker News",
-      "url": "https://astral.sh/blog/ty-1.0",
-      "score": 60,
-      "folder": "2026-12-02_0133_proj_demo_client_ty-1-0-fast-python-type-checker-and-lang"
-    },
     {
       "timestamp": "2026-12-03 06:33:01",
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
@@ -1076,6 +1062,22 @@
       "url": "http://arxiv.org/abs/2612.41454v1",
       "score": 30,
       "folder": "2026-12-25_1316_proj_demo_client_wam-beats-vla-on-most-tasks-in-a-control"
+    },
+    {
+      "timestamp": "2026-12-25 22:34:27",
+      "title": "Inference Cooperative",
+      "source": "Hacker News",
+      "url": "https://docs.inference.coop/",
+      "score": 60,
+      "folder": "2026-12-25_2234_proj_autonoma_os_inference-cooperative"
+    },
+    {
+      "timestamp": "2026-12-25 22:34:27",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.41450v1",
+      "score": 30,
+      "folder": "2026-12-25_2234_proj_demo_client_rsibench-can-ai-agents-improve-their-own"
     }
   ]
 }
