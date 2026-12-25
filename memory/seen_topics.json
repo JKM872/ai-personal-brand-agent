@@ -270,25 +270,11 @@
     "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
     "https://thinkingmachines.ai/news/inkling-interaction/",
     "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-    "https://github.com/PycKamil/skyfall"
+    "https://github.com/PycKamil/skyfall",
+    "https://github.com/yetone/alma",
+    "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop"
   ],
   "runs": [
-    {
-      "timestamp": "2026-11-30 06:53:59",
-      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-      "source": "Hacker News",
-      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-      "score": 64.0,
-      "folder": "2026-11-30_0653_proj_autonoma_os_nvidia-reportedly-cuts-gaming-gpu-supply"
-    },
-    {
-      "timestamp": "2026-11-30 06:53:59",
-      "title": "Claude and I found a dwarf planet candidate",
-      "source": "Hacker News",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "score": 60,
-      "folder": "2026-11-30_0653_proj_demo_client_claude-and-i-found-a-dwarf-planet-candid"
-    },
     {
       "timestamp": "2026-12-01 01:22:52",
       "title": "CrowdGPT – A Collaboratively Trained AI",
@@ -1072,6 +1058,22 @@
       "url": "https://github.com/PycKamil/skyfall",
       "score": 41.3,
       "folder": "2026-12-24_2234_proj_demo_client_pyckamil-skyfall"
+    },
+    {
+      "timestamp": "2026-12-25 05:01:08",
+      "title": "yetone/alma",
+      "source": "GitHub",
+      "url": "https://github.com/yetone/alma",
+      "score": 37.0,
+      "folder": "2026-12-25_0500_proj_autonoma_os_yetone-alma"
+    },
+    {
+      "timestamp": "2026-12-25 05:01:08",
+      "title": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "source": "GitHub",
+      "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "score": 36.5,
+      "folder": "2026-12-25_0500_proj_demo_client_xingrui7878-crypto-lokospace-ai-desktop"
     }
   ]
 }
