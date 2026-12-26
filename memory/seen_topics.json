@@ -278,25 +278,10 @@
     "https://docs.inference.coop/",
     "http://arxiv.org/abs/2612.41450v1",
     "http://arxiv.org/abs/2612.41447v1",
-    "http://arxiv.org/abs/2612.41437v1"
+    "http://arxiv.org/abs/2612.41437v1",
+    "https://github.com/xuliang2024/lowb"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-04 07:36:26",
-      "title": "wrong-nebula/forma",
-      "source": "GitHub",
-      "url": "https://github.com/wrong-nebula/forma",
-      "score": 75,
-      "folder": "2026-12-04_0736_proj_autonoma_os_wrong-nebula-forma"
-    },
-    {
-      "timestamp": "2026-12-04 07:36:26",
-      "title": "I quit big tech to build with AI",
-      "source": "Hacker News",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "score": 60,
-      "folder": "2026-12-04_0736_proj_demo_client_i-quit-big-tech-to-build-with-ai"
-    },
     {
       "timestamp": "2026-12-04 20:28:19",
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
@@ -1080,6 +1065,22 @@
       "url": "http://arxiv.org/abs/2612.41437v1",
       "score": 30,
       "folder": "2026-12-26_0459_proj_demo_client_rua-r1-scaling-reinforcement-learning-ac"
+    },
+    {
+      "timestamp": "2026-12-26 12:36:50",
+      "title": "xuliang2024/lowb",
+      "source": "GitHub",
+      "url": "https://github.com/xuliang2024/lowb",
+      "score": 27.5,
+      "folder": "2026-12-26_1236_proj_autonoma_os_xuliang2024-lowb"
+    },
+    {
+      "timestamp": "2026-12-26 12:36:50",
+      "title": "yetone/alma",
+      "source": "GitHub",
+      "url": "https://github.com/yetone/alma",
+      "score": 65,
+      "folder": "2026-12-26_1236_proj_demo_client_yetone-alma"
     }
   ]
 }
