@@ -281,25 +281,11 @@
     "http://arxiv.org/abs/2612.41437v1",
     "https://github.com/xuliang2024/lowb",
     "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-    "https://jeremycai.com/writing/new-model-decay"
+    "https://jeremycai.com/writing/new-model-decay",
+    "https://www.nippon.com/en/articles/-/58275",
+    "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-05 20:00:30",
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "source": "Hacker News",
-      "url": "https://mistral.ai/products/vibe/",
-      "score": 71.6,
-      "folder": "2026-12-05_2000_proj_autonoma_os_mistral-vibe-the-coding-agent-for-chonky"
-    },
-    {
-      "timestamp": "2026-12-05 20:00:30",
-      "title": "erkamyaman/safe-anything",
-      "source": "GitHub",
-      "url": "https://github.com/erkamyaman/safe-anything",
-      "score": 35.1,
-      "folder": "2026-12-05_2000_proj_demo_client_erkamyaman-safe-anything"
-    },
     {
       "timestamp": "2026-12-06 06:24:24",
       "title": "The bitter lesson for agent memory",
@@ -1083,6 +1069,22 @@
       "url": "https://github.com/yetone/alma",
       "score": 65,
       "folder": "2026-12-27_0448_proj_demo_client_yetone-alma"
+    },
+    {
+      "timestamp": "2026-12-27 12:49:33",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "source": "Hacker News",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "score": 52.0,
+      "folder": "2026-12-27_1249_proj_autonoma_os_japan-s-word-of-the-year-is-gyurareru-a-"
+    },
+    {
+      "timestamp": "2026-12-27 12:49:33",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "source": "Hacker News",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "score": 24.2,
+      "folder": "2026-12-27_1249_proj_demo_client_intel-gpu-d270-software-ready-for-evolvi"
     }
   ]
 }
