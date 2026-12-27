@@ -280,25 +280,10 @@
     "http://arxiv.org/abs/2612.41447v1",
     "http://arxiv.org/abs/2612.41437v1",
     "https://github.com/xuliang2024/lowb",
-    "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+    "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "https://jeremycai.com/writing/new-model-decay"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-05 06:37:45",
-      "title": "Claude still falls for old jailbreak exploits",
-      "source": "Hacker News",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "score": 60,
-      "folder": "2026-12-05_0637_proj_autonoma_os_claude-still-falls-for-old-jailbreak-exp"
-    },
-    {
-      "timestamp": "2026-12-05 06:37:45",
-      "title": "Intellectual Debt After Generative AI",
-      "source": "Hacker News",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "score": 60,
-      "folder": "2026-12-05_0637_proj_demo_client_intellectual-debt-after-generative-ai"
-    },
     {
       "timestamp": "2026-12-05 20:00:30",
       "title": "Mistral Vibe: The coding agent for chonky codebases",
@@ -1082,6 +1067,22 @@
       "url": "https://github.com/yetone/alma",
       "score": 65,
       "folder": "2026-12-26_2130_proj_demo_client_yetone-alma"
+    },
+    {
+      "timestamp": "2026-12-27 04:48:39",
+      "title": "New Model Decay",
+      "source": "Hacker News",
+      "url": "https://jeremycai.com/writing/new-model-decay",
+      "score": 0.8,
+      "folder": "2026-12-27_0448_proj_autonoma_os_new-model-decay"
+    },
+    {
+      "timestamp": "2026-12-27 04:48:39",
+      "title": "yetone/alma",
+      "source": "GitHub",
+      "url": "https://github.com/yetone/alma",
+      "score": 65,
+      "folder": "2026-12-27_0448_proj_demo_client_yetone-alma"
     }
   ]
 }
