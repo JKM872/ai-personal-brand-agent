@@ -283,25 +283,11 @@
     "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
     "https://jeremycai.com/writing/new-model-decay",
     "https://www.nippon.com/en/articles/-/58275",
-    "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+    "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-06 06:24:24",
-      "title": "The bitter lesson for agent memory",
-      "source": "Hacker News",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "score": 75,
-      "folder": "2026-12-06_0624_proj_autonoma_os_the-bitter-lesson-for-agent-memory"
-    },
-    {
-      "timestamp": "2026-12-06 06:24:24",
-      "title": "I gave Claude a $100 drone and some instructions",
-      "source": "Hacker News",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "score": 39.1,
-      "folder": "2026-12-06_0624_proj_demo_client_i-gave-claude-a-100-drone-and-some-instr"
-    },
     {
       "timestamp": "2026-12-06 19:59:53",
       "title": "LLM UI Smells and How to Avoid Them",
@@ -1085,6 +1071,22 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "score": 24.2,
       "folder": "2026-12-27_1249_proj_demo_client_intel-gpu-d270-software-ready-for-evolvi"
+    },
+    {
+      "timestamp": "2026-12-27 21:57:29",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "source": "Hacker News",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "score": 75,
+      "folder": "2026-12-27_2157_proj_autonoma_os_nvidia-s-ai-chips-use-6-9-of-world-euv-c"
+    },
+    {
+      "timestamp": "2026-12-27 21:57:29",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "source": "Hacker News",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "score": 52.0,
+      "folder": "2026-12-27_2157_proj_demo_client_dedicated-cryptanalysis-safeguards-for-g"
     }
   ]
 }
