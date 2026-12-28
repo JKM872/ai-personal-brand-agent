@@ -285,25 +285,11 @@
     "https://www.nippon.com/en/articles/-/58275",
     "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
     "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "https://twitter.com/addyosmani/status/2137276318526148657",
+    "https://twitter.com/nicodalporto/status/2137242152950452287"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-06 19:59:53",
-      "title": "LLM UI Smells and How to Avoid Them",
-      "source": "Hacker News",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "score": 60,
-      "folder": "2026-12-06_1959_proj_autonoma_os_llm-ui-smells-and-how-to-avoid-them"
-    },
-    {
-      "timestamp": "2026-12-06 19:59:53",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "source": "Hacker News",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "score": 60,
-      "folder": "2026-12-06_1959_proj_demo_client_mai-transcribe-2-5-the-new-frontier-of-s"
-    },
     {
       "timestamp": "2026-12-07 06:53:50",
       "title": "NSA weighing restrictions on AI-powered cryptography work",
@@ -1087,6 +1073,22 @@
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "score": 52.0,
       "folder": "2026-12-27_2157_proj_demo_client_dedicated-cryptanalysis-safeguards-for-g"
+    },
+    {
+      "timestamp": "2026-12-28 05:15:15",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "source": "Hacker News",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "score": 60,
+      "folder": "2026-12-28_0515_proj_autonoma_os_anthropic-engineer-confirms-putting-a-tr"
+    },
+    {
+      "timestamp": "2026-12-28 05:15:15",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "source": "Hacker News",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "score": 51.0,
+      "folder": "2026-12-28_0515_proj_demo_client_anthropic-engineer-claude-should-be-allo"
     }
   ]
 }
