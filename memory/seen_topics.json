@@ -287,25 +287,11 @@
     "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
     "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
     "https://twitter.com/addyosmani/status/2137276318526148657",
-    "https://twitter.com/nicodalporto/status/2137242152950452287"
+    "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "https://somebodygpt.com/",
+    "https://github.com/superdesk-one/superdesk"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-07 06:53:50",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "source": "Hacker News",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "score": 60,
-      "folder": "2026-12-07_0653_proj_autonoma_os_nsa-weighing-restrictions-on-ai-powered-"
-    },
-    {
-      "timestamp": "2026-12-07 06:53:50",
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "source": "Hacker News",
-      "url": "https://twitter.com/game00dev/status/2129709935953076495",
-      "score": 60,
-      "folder": "2026-12-07_0653_proj_demo_client_claude-now-burns-your-own-tokens-prepari"
-    },
     {
       "timestamp": "2026-12-08 01:30:11",
       "title": "wrong-nebula/sculta",
@@ -1089,6 +1075,22 @@
       "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
       "score": 51.0,
       "folder": "2026-12-28_0515_proj_demo_client_anthropic-engineer-claude-should-be-allo"
+    },
+    {
+      "timestamp": "2026-12-28 15:49:50",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "source": "Hacker News",
+      "url": "https://somebodygpt.com/",
+      "score": 60,
+      "folder": "2026-12-28_1549_proj_autonoma_os_somebodygpt-humans-replace-ai"
+    },
+    {
+      "timestamp": "2026-12-28 15:49:50",
+      "title": "superdesk-one/superdesk",
+      "source": "GitHub",
+      "url": "https://github.com/superdesk-one/superdesk",
+      "score": 45.5,
+      "folder": "2026-12-28_1549_proj_demo_client_superdesk-one-superdesk"
     }
   ]
 }
