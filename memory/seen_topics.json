@@ -289,25 +289,11 @@
     "https://twitter.com/addyosmani/status/2137276318526148657",
     "https://twitter.com/nicodalporto/status/2137242152950452287",
     "https://somebodygpt.com/",
-    "https://github.com/superdesk-one/superdesk"
+    "https://github.com/superdesk-one/superdesk",
+    "https://github.com/LayoutXML/Umber-Finch-check",
+    "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-08 01:30:11",
-      "title": "wrong-nebula/sculta",
-      "source": "GitHub",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "score": 75,
-      "folder": "2026-12-08_0130_proj_autonoma_os_wrong-nebula-sculta"
-    },
-    {
-      "timestamp": "2026-12-08 01:30:11",
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "source": "Hacker News",
-      "url": "https://cohere.com/blog/transcribe-2",
-      "score": 60,
-      "folder": "2026-12-08_0130_proj_demo_client_cohere-transcribe-2-open-weight-speech-r"
-    },
     {
       "timestamp": "2026-12-08 17:50:01",
       "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
@@ -1091,6 +1077,22 @@
       "url": "https://github.com/superdesk-one/superdesk",
       "score": 45.5,
       "folder": "2026-12-28_1549_proj_demo_client_superdesk-one-superdesk"
+    },
+    {
+      "timestamp": "2026-12-29 01:33:37",
+      "title": "Check if Claude's trojan ran on your device",
+      "source": "Hacker News",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "score": 60,
+      "folder": "2026-12-29_0133_proj_autonoma_os_check-if-claude-s-trojan-ran-on-your-dev"
+    },
+    {
+      "timestamp": "2026-12-29 01:33:37",
+      "title": "The Mind of a DeepSeek Engineer",
+      "source": "Hacker News",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "score": 60,
+      "folder": "2026-12-29_0133_proj_demo_client_the-mind-of-a-deepseek-engineer"
     }
   ]
 }
