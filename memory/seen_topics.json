@@ -291,25 +291,11 @@
     "https://somebodygpt.com/",
     "https://github.com/superdesk-one/superdesk",
     "https://github.com/LayoutXML/Umber-Finch-check",
-    "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+    "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-08 17:50:01",
-      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-      "source": "Hacker News",
-      "url": "https://carol-lyh.github.io/Jeveration/",
-      "score": 34.6,
-      "folder": "2026-12-08_1749_proj_autonoma_os_jeveration-a-frozen-vision-language-mode"
-    },
-    {
-      "timestamp": "2026-12-08 17:50:01",
-      "title": "mocasus/unprompted",
-      "source": "GitHub",
-      "url": "https://github.com/mocasus/unprompted",
-      "score": 32.2,
-      "folder": "2026-12-08_1749_proj_demo_client_mocasus-unprompted"
-    },
     {
       "timestamp": "2026-12-09 03:24:42",
       "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
@@ -1093,6 +1079,22 @@
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "score": 60,
       "folder": "2026-12-29_0133_proj_demo_client_the-mind-of-a-deepseek-engineer"
+    },
+    {
+      "timestamp": "2026-12-29 14:42:10",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "source": "Hacker News",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "score": 60,
+      "folder": "2026-12-29_1442_proj_autonoma_os_sony-updates-playstation-privacy-policy-"
+    },
+    {
+      "timestamp": "2026-12-29 14:42:10",
+      "title": "Removing a fraud prevention test from Claude",
+      "source": "Hacker News",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "score": 60,
+      "folder": "2026-12-29_1442_proj_demo_client_removing-a-fraud-prevention-test-from-cl"
     }
   ]
 }
