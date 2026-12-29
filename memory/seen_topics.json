@@ -293,25 +293,11 @@
     "https://github.com/LayoutXML/Umber-Finch-check",
     "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
     "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-    "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "https://github.com/simeronAI/marlin",
+    "https://github.com/andrew-babo/gflow4ai"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-09 03:24:42",
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "source": "Hacker News",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "score": 60,
-      "folder": "2026-12-09_0324_proj_autonoma_os_un-cri-de-c-ur-chiffr-restricting-llm-us"
-    },
-    {
-      "timestamp": "2026-12-09 03:24:42",
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "source": "Hacker News",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "score": 60,
-      "folder": "2026-12-09_0324_proj_demo_client_on-donald-knuth-s-lecture-claude-and-the"
-    },
     {
       "timestamp": "2026-12-09 20:11:04",
       "title": "Theta – A foundation model trained on neural network weights directly",
@@ -1095,6 +1081,22 @@
       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "score": 60,
       "folder": "2026-12-29_1442_proj_demo_client_removing-a-fraud-prevention-test-from-cl"
+    },
+    {
+      "timestamp": "2026-12-29 23:13:15",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "source": "Hacker News",
+      "url": "https://github.com/simeronAI/marlin",
+      "score": 60,
+      "folder": "2026-12-29_2313_proj_autonoma_os_marlin-4b-2-6-gb-model-beating-mistral-2"
+    },
+    {
+      "timestamp": "2026-12-29 23:13:15",
+      "title": "andrew-babo/gflow4ai",
+      "source": "GitHub",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "score": 45.6,
+      "folder": "2026-12-29_2313_proj_demo_client_andrew-babo-gflow4ai"
     }
   ]
 }
