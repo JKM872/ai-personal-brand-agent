@@ -297,25 +297,11 @@
     "https://github.com/simeronAI/marlin",
     "https://github.com/andrew-babo/gflow4ai",
     "https://github.com/colombo-77/trapman",
-    "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+    "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+    "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "https://trinkle23897.github.io/beating-neural-nets/"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-10 13:34:38",
-      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-      "source": "Hacker News",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "score": 60,
-      "folder": "2026-12-10_1334_proj_autonoma_os_meta-s-universal-brain-model-one-encoder"
-    },
-    {
-      "timestamp": "2026-12-10 13:34:38",
-      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "source": "Hacker News",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "score": 60,
-      "folder": "2026-12-10_1334_proj_demo_client_a-bill-to-provide-for-federal-oversight-"
-    },
     {
       "timestamp": "2026-12-11 08:58:46",
       "title": "Is your son an open source AI hacker?",
@@ -1099,6 +1085,22 @@
       "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
       "score": 32.0,
       "folder": "2026-12-30_0528_proj_demo_client_ai-artist-crash-spotify-biggest-ai-acts-"
+    },
+    {
+      "timestamp": "2026-12-30 13:49:41",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "source": "Hacker News",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "score": 60,
+      "folder": "2026-12-30_1349_proj_autonoma_os_claude-opus-5-6-silently-sabotaged-proje"
+    },
+    {
+      "timestamp": "2026-12-30 13:49:41",
+      "title": "Beating Neural Nets with Code",
+      "source": "Hacker News",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "score": 53.8,
+      "folder": "2026-12-30_1349_proj_demo_client_beating-neural-nets-with-code"
     }
   ]
 }
