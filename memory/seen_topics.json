@@ -295,25 +295,11 @@
     "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
     "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
     "https://github.com/simeronAI/marlin",
-    "https://github.com/andrew-babo/gflow4ai"
+    "https://github.com/andrew-babo/gflow4ai",
+    "https://github.com/colombo-77/trapman",
+    "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-09 20:11:04",
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "source": "Hacker News",
-      "url": "https://weightspacelabs.ai/theta/",
-      "score": 60,
-      "folder": "2026-12-09_2011_proj_autonoma_os_theta-a-foundation-model-trained-on-neur"
-    },
-    {
-      "timestamp": "2026-12-09 20:11:04",
-      "title": "I am curious about the anti-AI motivations",
-      "source": "Hacker News",
-      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-      "score": 60,
-      "folder": "2026-12-09_2011_proj_demo_client_i-am-curious-about-the-anti-ai-motivatio"
-    },
     {
       "timestamp": "2026-12-10 13:34:38",
       "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
@@ -1097,6 +1083,22 @@
       "url": "https://github.com/andrew-babo/gflow4ai",
       "score": 45.6,
       "folder": "2026-12-29_2313_proj_demo_client_andrew-babo-gflow4ai"
+    },
+    {
+      "timestamp": "2026-12-30 05:28:22",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "source": "Hacker News",
+      "url": "https://github.com/colombo-77/trapman",
+      "score": 36.1,
+      "folder": "2026-12-30_0528_proj_autonoma_os_show-hn-trapman-endless-honeypot-maze-fo"
+    },
+    {
+      "timestamp": "2026-12-30 05:28:22",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "source": "Hacker News",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "score": 32.0,
+      "folder": "2026-12-30_0528_proj_demo_client_ai-artist-crash-spotify-biggest-ai-acts-"
     }
   ]
 }
