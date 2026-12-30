@@ -299,25 +299,11 @@
     "https://github.com/colombo-77/trapman",
     "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
     "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-    "https://trinkle23897.github.io/beating-neural-nets/"
+    "https://trinkle23897.github.io/beating-neural-nets/",
+    "https://github.com/xraymemory/shrooms.md",
+    "http://arxiv.org/abs/2612.47164v1"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-11 08:58:46",
-      "title": "Is your son an open source AI hacker?",
-      "source": "Hacker News",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "score": 60,
-      "folder": "2026-12-11_0858_proj_autonoma_os_is-your-son-an-open-source-ai-hacker"
-    },
-    {
-      "timestamp": "2026-12-11 08:58:46",
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "source": "Hacker News",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "score": 60,
-      "folder": "2026-12-11_0858_proj_demo_client_us-govt-and-frontier-ai-labs-plotting-to"
-    },
     {
       "timestamp": "2026-12-12 05:23:40",
       "title": "GPT-6.3 Astra",
@@ -1101,6 +1087,22 @@
       "url": "https://trinkle23897.github.io/beating-neural-nets/",
       "score": 53.8,
       "folder": "2026-12-30_1349_proj_demo_client_beating-neural-nets-with-code"
+    },
+    {
+      "timestamp": "2026-12-30 23:22:44",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "source": "Hacker News",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "score": 75,
+      "folder": "2026-12-30_2322_proj_autonoma_os_shrooms-md-recreational-drugs-for-your-a"
+    },
+    {
+      "timestamp": "2026-12-30 23:22:44",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.47164v1",
+      "score": 45,
+      "folder": "2026-12-30_2322_proj_demo_client_worv-0-native-robot-control-with-memory-"
     }
   ]
 }
