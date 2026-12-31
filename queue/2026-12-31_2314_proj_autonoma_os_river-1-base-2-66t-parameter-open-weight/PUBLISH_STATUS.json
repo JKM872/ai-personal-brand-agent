@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-12-31 23:14:58",
+  "mode": "dry_run",
+  "topic": "River-1-Base: 2.66T-parameter open-weight model",
+  "dispatches": {
+    "website_article": "AWAITING_APPROVAL",
+    "linkedin": "AWAITING_APPROVAL",
+    "webhook": "AWAITING_APPROVAL",
+    "telegram": "AWAITING_APPROVAL",
+    "newsletter": "AWAITING_APPROVAL"
+  },
+  "status_summary": "GOTOWE W KOLEJCE — czeka na akceptację człowieka (python approve.py list)"
+}

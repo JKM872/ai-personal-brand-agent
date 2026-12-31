@@ -305,25 +305,11 @@
     "https://github.com/DeadInternetStudios/wet-pixels",
     "http://arxiv.org/abs/2612.48927v1",
     "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-    "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
+    "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+    "https://river.ai/river-1-base",
+    "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-13 12:13:11",
-      "title": "sai2fast/zword",
-      "source": "GitHub",
-      "url": "https://github.com/sai2fast/zword",
-      "score": 42.3,
-      "folder": "2026-12-13_1213_proj_autonoma_os_sai2fast-zword"
-    },
-    {
-      "timestamp": "2026-12-13 12:13:11",
-      "title": "Agentic Video Motion Editing with Point Tracks",
-      "source": "ArXiv",
-      "url": "http://arxiv.org/abs/2612.17336v1",
-      "score": 30,
-      "folder": "2026-12-13_1213_proj_demo_client_agentic-video-motion-editing-with-point-"
-    },
     {
       "timestamp": "2026-12-14 07:27:35",
       "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
@@ -1107,6 +1093,22 @@
       "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
       "score": 60,
       "folder": "2026-12-31_1401_proj_demo_client_sri-lankan-academy-trains-hundreds-to-fl"
+    },
+    {
+      "timestamp": "2026-12-31 23:14:58",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "source": "Hacker News",
+      "url": "https://river.ai/river-1-base",
+      "score": 60,
+      "folder": "2026-12-31_2314_proj_autonoma_os_river-1-base-2-66t-parameter-open-weight"
+    },
+    {
+      "timestamp": "2026-12-31 23:14:58",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "source": "Hacker News",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "score": 60,
+      "folder": "2026-12-31_2314_proj_demo_client_good-enough-local-inference-on-mac"
     }
   ]
 }
