@@ -301,25 +301,11 @@
     "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
     "https://trinkle23897.github.io/beating-neural-nets/",
     "https://github.com/xraymemory/shrooms.md",
-    "http://arxiv.org/abs/2612.47164v1"
+    "http://arxiv.org/abs/2612.47164v1",
+    "https://github.com/DeadInternetStudios/wet-pixels",
+    "http://arxiv.org/abs/2612.48927v1"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-12 05:23:40",
-      "title": "GPT-6.3 Astra",
-      "source": "Hacker News",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "score": 60,
-      "folder": "2026-12-12_0523_proj_autonoma_os_gpt-6-3-astra"
-    },
-    {
-      "timestamp": "2026-12-12 05:23:41",
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "source": "Hacker News",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "score": 60,
-      "folder": "2026-12-12_0523_proj_demo_client_gpt-6-3-astra-is-1-point-behind-claude-f"
-    },
     {
       "timestamp": "2026-12-12 21:45:14",
       "title": "Search smuggling: AI rigs its research to prove its point",
@@ -1103,6 +1089,22 @@
       "url": "http://arxiv.org/abs/2612.47164v1",
       "score": 45,
       "folder": "2026-12-30_2322_proj_demo_client_worv-0-native-robot-control-with-memory-"
+    },
+    {
+      "timestamp": "2026-12-31 05:29:02",
+      "title": "DeadInternetStudios/wet-pixels",
+      "source": "GitHub",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "score": 40.5,
+      "folder": "2026-12-31_0528_proj_autonoma_os_deadinternetstudios-wet-pixels"
+    },
+    {
+      "timestamp": "2026-12-31 05:29:02",
+      "title": "AI Agents Replacing Human Players: Application in Game Balancing",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.48927v1",
+      "score": 30,
+      "folder": "2026-12-31_0528_proj_demo_client_ai-agents-replacing-human-players-applic"
     }
   ]
 }
