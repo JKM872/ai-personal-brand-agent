@@ -303,25 +303,11 @@
     "https://github.com/xraymemory/shrooms.md",
     "http://arxiv.org/abs/2612.47164v1",
     "https://github.com/DeadInternetStudios/wet-pixels",
-    "http://arxiv.org/abs/2612.48927v1"
+    "http://arxiv.org/abs/2612.48927v1",
+    "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-12 21:45:14",
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "source": "Hacker News",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "score": 60,
-      "folder": "2026-12-12_2145_proj_autonoma_os_search-smuggling-ai-rigs-its-research-to"
-    },
-    {
-      "timestamp": "2026-12-12 21:45:14",
-      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-      "source": "ArXiv",
-      "url": "http://arxiv.org/abs/2612.17347v1",
-      "score": 45,
-      "folder": "2026-12-12_2145_proj_demo_client_mi-mmsearch-multi-image-vision-centric-b"
-    },
     {
       "timestamp": "2026-12-13 12:13:11",
       "title": "sai2fast/zword",
@@ -1105,6 +1091,22 @@
       "url": "http://arxiv.org/abs/2612.48927v1",
       "score": 30,
       "folder": "2026-12-31_0528_proj_demo_client_ai-agents-replacing-human-players-applic"
+    },
+    {
+      "timestamp": "2026-12-31 14:01:07",
+      "title": "Claude Sift Beacon Evidence",
+      "source": "Hacker News",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "score": 60,
+      "folder": "2026-12-31_1401_proj_autonoma_os_claude-sift-beacon-evidence"
+    },
+    {
+      "timestamp": "2026-12-31 14:01:07",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "source": "Hacker News",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "score": 60,
+      "folder": "2026-12-31_1401_proj_demo_client_sri-lankan-academy-trains-hundreds-to-fl"
     }
   ]
 }
