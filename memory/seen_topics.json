@@ -309,25 +309,11 @@
     "https://river.ai/river-1-base",
     "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
     "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-    "http://arxiv.org/abs/2612.50924v1"
+    "http://arxiv.org/abs/2612.50924v1",
+    "https://github.com/colombo-77/Trapman",
+    "http://arxiv.org/abs/2612.51184v1"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-15 09:41:54",
-      "title": "Gemini Agent",
-      "source": "Hacker News",
-      "url": "https://gemini.google/overview/agent/",
-      "score": 75,
-      "folder": "2026-12-15_0941_proj_autonoma_os_gemini-agent"
-    },
-    {
-      "timestamp": "2026-12-15 09:41:54",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "source": "Hacker News",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "score": 60,
-      "folder": "2026-12-15_0941_proj_demo_client_gpt-6-3-astra-is-a-beast-at-video-creati"
-    },
     {
       "timestamp": "2026-12-16 05:40:32",
       "title": "Gemini Decision 2",
@@ -1111,6 +1097,22 @@
       "url": "http://arxiv.org/abs/2612.50924v1",
       "score": 45,
       "folder": "2027-01-01_0549_proj_demo_client_forecasting-short-budget-reasoning-accur"
+    },
+    {
+      "timestamp": "2027-01-01 14:40:17",
+      "title": "colombo-77/Trapman",
+      "source": "GitHub",
+      "url": "https://github.com/colombo-77/Trapman",
+      "score": 33.3,
+      "folder": "2027-01-01_1440_proj_autonoma_os_colombo-77-trapman"
+    },
+    {
+      "timestamp": "2027-01-01 14:40:17",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.51184v1",
+      "score": 30,
+      "folder": "2027-01-01_1440_proj_demo_client_silent-influence-how-minimal-inter-agent"
     }
   ]
 }
