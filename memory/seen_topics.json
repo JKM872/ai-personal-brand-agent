@@ -307,25 +307,11 @@
     "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
     "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
     "https://river.ai/river-1-base",
-    "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
+    "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+    "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "http://arxiv.org/abs/2612.50924v1"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-14 07:27:35",
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "source": "Hacker News",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "score": 75,
-      "folder": "2026-12-14_0727_proj_autonoma_os_ai-agent-cracks-hdmi-s-hdcp-2-x-encrypti"
-    },
-    {
-      "timestamp": "2026-12-14 07:27:35",
-      "title": "Young viewers are losing interest in AI-made content",
-      "source": "Hacker News",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "score": 60,
-      "folder": "2026-12-14_0727_proj_demo_client_young-viewers-are-losing-interest-in-ai-"
-    },
     {
       "timestamp": "2026-12-15 09:41:54",
       "title": "Gemini Agent",
@@ -1109,6 +1095,22 @@
       "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
       "score": 60,
       "folder": "2026-12-31_2314_proj_demo_client_good-enough-local-inference-on-mac"
+    },
+    {
+      "timestamp": "2027-01-01 05:49:59",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "source": "Hacker News",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "score": 53.2,
+      "folder": "2027-01-01_0549_proj_autonoma_os_honest-errors-or-fraud-ai-audits-of-scie"
+    },
+    {
+      "timestamp": "2027-01-01 05:49:59",
+      "title": "Forecasting Short-Budget Reasoning Accuracy: Grid Artifacts, Extrapolation Limits, and Readout Sensitivity",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.50924v1",
+      "score": 45,
+      "folder": "2027-01-01_0549_proj_demo_client_forecasting-short-budget-reasoning-accur"
     }
   ]
 }
