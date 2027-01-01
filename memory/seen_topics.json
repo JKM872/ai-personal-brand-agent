@@ -311,25 +311,11 @@
     "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
     "http://arxiv.org/abs/2612.50924v1",
     "https://github.com/colombo-77/Trapman",
-    "http://arxiv.org/abs/2612.51184v1"
+    "http://arxiv.org/abs/2612.51184v1",
+    "https://timjansen.id/p/feed/post/21",
+    "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-16 05:40:32",
-      "title": "Gemini Decision 2",
-      "source": "Hacker News",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "score": 60,
-      "folder": "2026-12-16_0540_proj_autonoma_os_gemini-decision-2"
-    },
-    {
-      "timestamp": "2026-12-16 05:40:32",
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "source": "Hacker News",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "score": 60,
-      "folder": "2026-12-16_0540_proj_demo_client_we-call-upon-congress-to-protect-open-so"
-    },
     {
       "timestamp": "2026-12-16 16:49:49",
       "title": "AI attack tools are making margin calls on tech debt",
@@ -1113,6 +1099,22 @@
       "url": "http://arxiv.org/abs/2612.51184v1",
       "score": 30,
       "folder": "2027-01-01_1440_proj_demo_client_silent-influence-how-minimal-inter-agent"
+    },
+    {
+      "timestamp": "2027-01-01 23:21:51",
+      "title": "The frustrations of Show HN in the AI age",
+      "source": "Hacker News",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "score": 60,
+      "folder": "2027-01-01_2321_proj_autonoma_os_the-frustrations-of-show-hn-in-the-ai-ag"
+    },
+    {
+      "timestamp": "2027-01-01 23:21:51",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "source": "Hacker News",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "score": 60,
+      "folder": "2027-01-01_2321_proj_demo_client_newer-claude-seems-more-willing-to-imple"
     }
   ]
 }
