@@ -313,25 +313,11 @@
     "https://github.com/colombo-77/Trapman",
     "http://arxiv.org/abs/2612.51184v1",
     "https://timjansen.id/p/feed/post/21",
-    "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+    "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "https://arxiv.org/abs/2612.49265",
+    "http://arxiv.org/abs/2612.51130v1"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-16 16:49:49",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "source": "Hacker News",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "score": 60,
-      "folder": "2026-12-16_1649_proj_autonoma_os_ai-attack-tools-are-making-margin-calls-"
-    },
-    {
-      "timestamp": "2026-12-16 16:49:49",
-      "title": "Gemini Titanium",
-      "source": "Hacker News",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "score": 49.4,
-      "folder": "2026-12-16_1649_proj_demo_client_gemini-titanium"
-    },
     {
       "timestamp": "2026-12-16 23:50:19",
       "title": "AI undermines decades of research on effective problem solving",
@@ -1115,6 +1101,22 @@
       "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "score": 60,
       "folder": "2027-01-01_2321_proj_demo_client_newer-claude-seems-more-willing-to-imple"
+    },
+    {
+      "timestamp": "2027-01-02 05:16:45",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "source": "Hacker News",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "score": 46.5,
+      "folder": "2027-01-02_0516_proj_autonoma_os_detecting-speech-without-ai-in-just-18-k"
+    },
+    {
+      "timestamp": "2027-01-02 05:16:45",
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.51130v1",
+      "score": 30,
+      "folder": "2027-01-02_0516_proj_demo_client_sapience-a-hybrid-architecture-for-long-"
     }
   ]
 }
