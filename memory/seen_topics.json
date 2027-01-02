@@ -315,25 +315,11 @@
     "https://timjansen.id/p/feed/post/21",
     "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
     "https://arxiv.org/abs/2612.49265",
-    "http://arxiv.org/abs/2612.51130v1"
+    "http://arxiv.org/abs/2612.51130v1",
+    "http://arxiv.org/abs/2612.51122v1",
+    "http://arxiv.org/abs/2612.51117v1"
   ],
   "runs": [
-    {
-      "timestamp": "2026-12-16 23:50:19",
-      "title": "AI undermines decades of research on effective problem solving",
-      "source": "Hacker News",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "score": 60,
-      "folder": "2026-12-16_2350_proj_autonoma_os_ai-undermines-decades-of-research-on-eff"
-    },
-    {
-      "timestamp": "2026-12-16 23:50:19",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "source": "Hacker News",
-      "url": "https://www.allstate.com/serviceupdate",
-      "score": 60,
-      "folder": "2026-12-16_2350_proj_demo_client_allstate-has-been-attacked-almost-contin"
-    },
     {
       "timestamp": "2026-12-17 05:00:17",
       "title": "Gemini Live 1 and Gemini Live Duplex 1",
@@ -1117,6 +1103,22 @@
       "url": "http://arxiv.org/abs/2612.51130v1",
       "score": 30,
       "folder": "2027-01-02_0516_proj_demo_client_sapience-a-hybrid-architecture-for-long-"
+    },
+    {
+      "timestamp": "2027-01-02 13:13:38",
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.51122v1",
+      "score": 30,
+      "folder": "2027-01-02_1313_proj_autonoma_os_lafree-world-model-label-free-pretrainin"
+    },
+    {
+      "timestamp": "2027-01-02 13:13:38",
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.51117v1",
+      "score": 30,
+      "folder": "2027-01-02_1313_proj_demo_client_understanding-state-tracking-in-multimod"
     }
   ]
 }
